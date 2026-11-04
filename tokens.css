@@ -1,0 +1,25 @@
+/* 기존 webfontworld 주소는 글꼴을 내려주지 않아, 버전을 고정한 CDN에서 직접 읽는다 */
+@font-face { font-family: "GmarketSans"; font-weight: 500; font-display: swap; src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff") format("woff"); }
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.25rem, 5vw + 1rem, 5.25rem); --text-signature: min(26vw, 12rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  /* 브랜드: 기존 사이트의 초록 #3b5a45, #2c4535와 베이지 바탕을 그대로 쓰고, 글자색만 대비 기준에 맞춰 조정 */
+  --color-paper: #fcfbf9; --color-paper-2: #f6f3ee; --color-paper-3: #e8dfd3;
+  --color-ink: #26302a; --color-ink-2: #4f5952; --color-muted: #6f5c48;
+  --color-rule: #e5e0d8;
+  --color-accent: #3b5a45; --color-accent-dark: #2c4535; --color-accent-ink: #fcfbf9; --color-focus: #3b5a45;
+  --color-on-accent-2: #d1bfae; --color-rule-on-accent: #4d6656;
+  --color-scrim: rgb(38 48 42 / 0.55); --color-shadow: rgb(38 48 42 / 0.1);
+  --font-display: "GmarketSans", "Noto Sans KR", ui-sans-serif, sans-serif; --font-body: "Noto Sans KR", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-body);
+  --display-weight: 500;
+  --radius-card: 16px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: 0 8px 24px var(--color-shadow);
+  --tracking-display: -0.02em;
+  --nav-height: 64px;
+}

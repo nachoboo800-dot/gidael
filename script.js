@@ -15,11 +15,16 @@ document.addEventListener('DOMContentLoaded', () => {
     function openMobileMenu() {
         mobileMenuOverlay.classList.add('active');
         document.body.style.overflow = 'hidden';
+        mobileMenuBtn.setAttribute('aria-expanded', 'true');
+        mobileCloseBtn.focus();
     }
 
     function closeMobileMenu() {
+        if (!mobileMenuOverlay.classList.contains('active')) return;
         mobileMenuOverlay.classList.remove('active');
         document.body.style.overflow = '';
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        mobileMenuBtn.focus();
     }
 
     if (mobileMenuBtn) mobileMenuBtn.addEventListener('click', openMobileMenu);
@@ -46,11 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const scrollY = window.scrollY;
 
         // shadow
-        if (scrollY > 50) {
-            navbar.style.boxShadow = '0 4px 20px rgba(0,0,0,0.08)';
-        } else {
-            navbar.style.boxShadow = '0 1px 10px rgba(0,0,0,0.04)';
-        }
+        navbar.classList.toggle('is-scrolled', scrollY > 50);
 
         // active link highlight
         let current = '';
@@ -100,8 +101,10 @@ document.addEventListener('DOMContentLoaded', () => {
         btn.addEventListener('click', () => {
             const filter = btn.dataset.filter;
 
-            filterBtns.forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
+            filterBtns.forEach(b => {
+                b.classList.toggle('active', b === btn);
+                b.setAttribute('aria-pressed', b === btn);
+            });
 
             serviceCards.forEach(card => {
                 if (filter === 'all' || card.dataset.category === filter) {
@@ -121,18 +124,27 @@ document.addEventListener('DOMContentLoaded', () => {
     const modalTriggers = document.querySelectorAll('[data-modal]');
     const modals = document.querySelectorAll('.modal');
 
+    // 팝업 뒤 화면을 비활성화해 Tab 이동이 팝업 안에 머물게 한다
+    const behindModal = document.querySelectorAll('.navbar, main, .footer, .scroll-top');
+    let modalOpener = null;
+
     function openModal(modalId) {
         const modal = document.getElementById(modalId);
         if (!modal) return;
+        modalOpener = document.activeElement;
         modal.classList.add('active');
         modal.setAttribute('aria-hidden', 'false');
         document.body.style.overflow = 'hidden';
+        behindModal.forEach(el => { el.inert = true; });
+        modal.querySelector('.modal-close').focus();
     }
 
     function closeModal(modal) {
         modal.classList.remove('active');
         modal.setAttribute('aria-hidden', 'true');
         document.body.style.overflow = '';
+        behindModal.forEach(el => { el.inert = false; });
+        if (modalOpener) modalOpener.focus();
     }
 
     modalTriggers.forEach(trigger => {
@@ -155,6 +167,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (e.key === 'Escape') {
             const activeModal = document.querySelector('.modal.active');
             if (activeModal) closeModal(activeModal);
+            closeMobileMenu();
         }
     });
 
@@ -169,8 +182,10 @@ document.addEventListener('DOMContentLoaded', () => {
             btn.addEventListener('click', () => {
                 const target = btn.dataset.tab;
 
-                tabBtns.forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
+                tabBtns.forEach(b => {
+                    b.classList.toggle('active', b === btn);
+                    b.setAttribute('aria-selected', b === btn);
+                });
 
                 panels.forEach(p => {
                     p.classList.toggle('active', p.dataset.panel === target);
@@ -200,6 +215,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 parent.classList.add('open');
                 btn.classList.add('active');
             }
+            btn.setAttribute('aria-expanded', !isOpen);
         });
     });
 
@@ -226,8 +242,10 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
+    const scrollBehavior = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+
     scrollTopBtn.addEventListener('click', () => {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        window.scrollTo({ top: 0, behavior: scrollBehavior() });
     });
 
     /* ============================================
@@ -245,7 +263,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const navHeight = navbar.offsetHeight;
             const targetPos = target.getBoundingClientRect().top + window.scrollY - navHeight + 1;
 
-            window.scrollTo({ top: targetPos, behavior: 'smooth' });
+            window.scrollTo({ top: targetPos, behavior: scrollBehavior() });
         });
     });
 

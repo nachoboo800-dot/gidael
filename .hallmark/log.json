@@ -1,0 +1,31 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "Index-First",
+  "theme": "brand",
+  "axes": "light/geometric-sans/chromatic-green",
+  "hero": "Corridor",
+  "nav": "floating pill",
+  "footer": "statement",
+  "imagery": "type",
+  "photos": [],
+  "entry": "js-center-homepage",
+  "fingerprint": "index/corridor/pill/statement/rows/band",
+  "sections": [
+   "Hero",
+   "Index",
+   "Rows",
+   "Band",
+   "Rows",
+   "Grid",
+   "Split",
+   "Footer"
+  ],
+  "signature": "괜찮아 set as the largest thing on the page",
+  "waived": [],
+  "prompt": "심리상담센터 사이트: 프로그램을 살펴보고 문의한다",
+  "date": "2026-11-04"
+ }
+]
