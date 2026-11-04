@@ -8,6 +8,9 @@
 /* Hallmark · reworded "신앙인의 자리에서 쓰는 글" to "우리 신앙 이야기" · 54 names the category line, so the category is the heading and this line stays as the sentence beneath it */
 /* Hallmark · dropped "THIS IS ME!" from the hero · 54 names the badge, the phrase stays in the title, the program list and the footer */
 /* Hallmark · dismissed 58 · the program rows hold the owner's full descriptions, and redesign keeps the words */
+/* Hallmark · waive 38iii · appears once in the hero as the signature word · the owner asked for colour on text, and 괜찮아 is the centre's own word, set in the brand green */
+/* Hallmark · waive 23 · 괜찮아 is one word in the secondary brand green, the rose accent covers 1.1% of the 1280x800 fold on the enquiry buttons only · the page's green takes the supporting role here so the rose can stand out */
+/* Hallmark · dismissed 23 · the display word is set in the secondary brand green, and the accent role belongs to the rose */
 /* Hallmark · answered F4 · the active filter is a selected tab state, not a second primary button */
 /* Hallmark · answered F7 · the floating pill nav is the drawn nav shape, the rest are controls and tags */
 /* Hallmark · hero-review: fix · 5 findings · 4 resolved 1 unresolved · the centred stack is the Corridor posture, kept */
@@ -20,14 +23,15 @@ body { word-break: keep-all; overflow-wrap: break-word; }
 ul { margin: 0; padding: 0; list-style: none; }
 h4, h5 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight); }
 h1, h2 { line-height: 1.2; }
+h2 { color: var(--color-accent); }
 button { color: inherit; cursor: pointer; }
 .ph { line-height: 1; }
 
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 48px; padding: 0 var(--space-lg); border: var(--rule-hair) solid var(--color-accent); border-radius: var(--radius-pill); font-weight: 500; text-decoration: none; white-space: nowrap; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
 .btn:active, .filter-btn:active, .card-more-btn:active, .program-btn:active, .scroll-top:active { transform: translateY(1px); }
 .btn:disabled, .filter-btn:disabled, .card-more-btn:disabled, .program-btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
-.btn.primary { background: var(--color-accent); color: var(--color-accent-ink); }
-.btn.primary:hover { background: var(--color-accent-dark); }
+.btn.primary { background: var(--color-point); border-color: var(--color-point); color: var(--color-point-ink); }
+.btn.primary:hover { background: var(--color-point-dark); border-color: var(--color-point-dark); }
 .btn.secondary { background: transparent; color: var(--color-accent); }
 .btn.secondary:hover { background: var(--color-paper-2); }
 
@@ -66,7 +70,7 @@ button { color: inherit; cursor: pointer; }
 .hero { display: grid; place-items: center; min-height: 100svh; padding-block: calc(var(--nav-height) + var(--space-lg)) var(--space-lg); text-align: center; background: var(--color-paper-2); }
 .main-title { max-width: none; font-size: var(--text-display); }
 .main-title span { display: block; }
-.hero-word { font-size: var(--text-signature); line-height: 1.1; }
+.hero-word { font-size: var(--text-signature); line-height: 1.1; color: var(--color-accent); }
 @media (min-width: 60rem) { .hero-word { font-size: min(16vw, 28svh); } }
 .subtitle { margin-top: var(--space-lg); margin-inline: auto; color: var(--color-ink-2); }
 .hero-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-sm); margin-top: var(--space-xl); }
@@ -104,6 +108,7 @@ button { color: inherit; cursor: pointer; }
 .program-sub { color: var(--color-on-accent-2); }
 .program-btn { min-height: 44px; padding: 0 var(--space-md); border: var(--rule-hair) solid var(--color-on-accent-2); border-radius: var(--radius-pill); background: transparent; color: var(--color-accent-ink); white-space: nowrap; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
 .program-btn:hover { background: var(--color-accent); }
+.faith-box h2 { color: inherit; }
 .faith-box .lead { color: var(--color-on-accent-2); }
 .faith-box .section-header { margin-bottom: 0; }
 
@@ -138,6 +143,7 @@ button { color: inherit; cursor: pointer; }
 .contact-item strong { font-weight: 500; color: var(--color-muted); }
 .contact-text-value { font-family: var(--font-display); font-size: var(--text-title); }
 .contact-text-value a { color: var(--color-accent); text-underline-offset: 0.2em; white-space: nowrap; }
+.contact-text-value a[href^="tel:"] { color: var(--color-point); font-weight: 500; }
 .contact-text-value .ph { font-size: var(--text-md); vertical-align: baseline; }
 .qr-box { justify-self: end; width: min(100%, 20rem); }
 .qr-box img { width: 100%; border-radius: var(--radius-card); }
@@ -147,7 +153,7 @@ button { color: inherit; cursor: pointer; }
 .footer { --color-focus: var(--color-accent-ink); padding-block: var(--space-3xl) var(--space-xl); background: var(--color-accent); color: var(--color-accent-ink); }
 .footer-desc { max-width: 24ch; font-family: var(--font-display); font-size: var(--text-section); font-weight: var(--display-weight); line-height: 1.25; text-wrap: balance; }
 .footer-main { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg) var(--gap-columns); margin-top: var(--space-2xl); padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule-on-accent); }
-.footer-logo { font-size: var(--text-lg); max-width: none; line-height: 1.4; }
+.footer-logo { color: inherit; font-size: var(--text-lg); max-width: none; line-height: 1.4; }
 .footer-slogan { margin-top: var(--space-2xs); color: var(--color-paper-3); }
 .footer-contact { display: grid; gap: var(--space-2xs); justify-items: end; text-align: right; }
 .footer-copyright { margin-top: var(--space-xl); font-size: var(--text-sm); color: var(--color-paper-3); }
