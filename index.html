@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS마음상담센터 | THIS IS ME! · 괜찮아</title>
+    <meta name="description" content="평안함을 찾는 여정 함께 하겠습니다">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link href="https://webfontworld.github.io/gmarket/GmarketSans.css" rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body>
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <i class="ph ph-leaf title-icon"></i>
+                JS마음상담센터
+            </a>
+            <div class="nav-links">
+                <a href="#home" class="nav-link">홈</a>
+                <a href="#about" class="nav-link">센터장 소개</a>
+                <a href="#services" class="nav-link">상담/프로그램</a>
+                <a href="#faith" class="nav-link">신앙 & 사역</a>
+                <a href="#stories" class="nav-link">이야기</a>
+                <a href="#contact" class="nav-link">오시는 길</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="메뉴 열기">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay">
+        <div class="mobile-menu">
+            <button class="mobile-close-btn" aria-label="메뉴 닫기">
+                <i class="ph ph-x"></i>
+            </button>
+            <div class="mobile-links">
+                <a href="#home" class="mobile-link">홈</a>
+                <a href="#about" class="mobile-link">센터장 소개</a>
+                <a href="#services" class="mobile-link">상담/프로그램</a>
+                <a href="#faith" class="mobile-link">신앙 & 사역</a>
+                <a href="#stories" class="mobile-link">이야기</a>
+                <a href="#contact" class="mobile-link">오시는 길</a>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- ========== HOME ========== -->
+        <section id="home" class="hero section-padding">
+            <div class="container hero-container">
+                <div class="hero-content fade-in-up">
+                    <span class="badge">THIS IS ME!</span>
+                    <h1 class="main-title">그럴 수 있어 <br><span class="accent">괜찮아 <br></span> 그것이 최선이었어</h1>
+                    <p class="subtitle">괜찮아, 내 모습 그대로 편안해지길</p>
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn primary">프로그램 알아보기 <i class="ph ph-arrow-right"></i></a>
+                        <a href="#contact" class="btn secondary">상담 문의</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-scroll-hint">
+                <i class="ph ph-caret-down"></i>
+            </div>
+        </section>
+
+        <!-- ========== ABOUT ========== -->
+        <section id="about" class="about section-padding">
+            <div class="container">
+                <div class="section-header fade-in-up">
+                    <span class="section-tag">ABOUT</span>
+                    <h2 class="title">센터장 소개</h2>
+                    <p class="desc">조준성 센터장</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card fade-in-up">
+                        <div class="icon-box"><i class="ph ph-certificate"></i></div>
+                        <h3>자격 및 학력</h3>
+                        <ul>
+                            <li>정신건강 임상심리사 1급 843호 (보건복지부)</li>
+                            <li>MLST 학습전문가</li>
+                            <li>강원대학교 일반대학원 임상/상담심리 석사</li>
+                        </ul>
+                    </div>
+
+                    <div class="about-card fade-in-up" style="transition-delay: 0.1s;">
+                        <div class="icon-box"><i class="ph ph-buildings"></i></div>
+                        <h3>주요 이력</h3>
+                        <ul>
+                            <li>현 강릉 율곡병원</li>
+                            <li>현 강원 광역 아동학대 피해 병원 자문위원 및 심리평가</li>
+                            <li>강릉 국군병원</li>
+                            <li>서초/강동/춘천 허그맘 허그인</li>
+                            <li>하남 마리 정신건강의학과</li>
+                            <li>춘천 마음숲 정신건강의학과</li>
+                            <li>목동 정신건강의학과</li>
+                            <li>초록우산 아동보호 전문기관 심리평가</li>
+                        </ul>
+                    </div>
+
+                    <div class="about-card fade-in-up" style="transition-delay: 0.2s;">
+                        <div class="icon-box"><i class="ph ph-chalkboard-teacher"></i></div>
+                        <h3>강의 및 사역</h3>
+                        <ul>
+                            <li>기독교 대한 감리회 권사</li>
+                            <li>청년부 특강 및 부부/부모교육 수십 회 출강</li>
+                            <li>하만나 · 우아바 프로그램 리드</li>
+                            <li>전국 교회·수련회 신앙 인격 성장 특강 다수</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SERVICES ========== -->
+        <section id="services" class="services section-padding">
+            <div class="container">
+                <div class="section-header fade-in-up">
+                    <span class="section-tag">SERVICES</span>
+                    <h2 class="title">상담 / 프로그램</h2>
+                    <p class="desc">정확한 진단과 따뜻한 심리 치료, 그리고 건강한 성장을 돕는 프로그램을 제공합니다.</p>
+                </div>
+
+                <!-- Services filter tabs -->
+                <div class="service-filter fade-in-up">
+                    <button class="filter-btn active" data-filter="all">전체</button>
+                    <button class="filter-btn" data-filter="assessment">심리평가</button>
+                    <button class="filter-btn" data-filter="therapy">치료</button>
+                    <button class="filter-btn" data-filter="parent">부모교육</button>
+                    <button class="filter-btn" data-filter="growth">인격성장</button>
+                </div>
+
+                <div class="service-cards">
+                    <!-- 심리평가: 소아/청소년 일반 -->
+                    <div class="service-card fade-in-up" data-category="assessment">
+                        <div class="service-icon"><i class="ph ph-brain"></i></div>
+                        <span class="service-meta">심리평가 · 약 2~3시간</span>
+                        <h3>소아 / 청소년 심리평가</h3>
+                        <p>발달, 신경학적·인지적 자원, 기질 및 성격 파악을 통해 정확한 진단과 맞춤 양육 방향을 제공합니다.
+                            치료적 진단뿐 아니라 자녀 이해를 위한 평가까지 함께 진행합니다.</p>
+                        <div class="tags">
+                            <span class="tag">K-WISC-V</span>
+                            <span class="tag">MMPI-A</span>
+                            <span class="tag">로샤</span>
+                            <span class="tag">CAT</span>
+                            <span class="tag">TCI</span>
+                        </div>
+                        <button class="card-more-btn" data-modal="modal-child-assessment">
+                            자세히 보기 <i class="ph ph-arrow-up-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- 심리평가: 진로 -->
+                    <div class="service-card fade-in-up" data-category="assessment" style="transition-delay: 0.1s;">
+                        <div class="service-icon"><i class="ph ph-compass"></i></div>
+                        <span class="service-meta">학습·진로 평가</span>
+                        <h3>학습 / 진로 심리평가</h3>
+                        <p>능력, 흥미, 가치관, 학습 전략(메타인지·정서·동기)과 환경 요인을 통합적으로 분석하여
+                            학생에게 가장 맞는 학습 방향과 진로 설정을 안내합니다.</p>
+                        <div class="tags">
+                            <span class="tag">MLST-2</span>
+                            <span class="tag">홀랜드 적성</span>
+                            <span class="tag">KIM'S 관리기능</span>
+                            <span class="tag">PATy-2</span>
+                        </div>
+                        <button class="card-more-btn" data-modal="modal-career-assessment">
+                            자세히 보기 <i class="ph ph-arrow-up-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- 심리평가: 성인 -->
+                    <div class="service-card fade-in-up" data-category="assessment" style="transition-delay: 0.2s;">
+                        <div class="service-icon"><i class="ph ph-user-focus"></i></div>
+                        <span class="service-meta">성인 심리평가 · 약 2~3시간</span>
+                        <h3>성인 심리평가</h3>
+                        <p>정확한 진단과 치료 방향 제공, 그리고 자신의 기질과 성격 특성 파악을 통해 일상의 대처 전략을 세우는 데
+                            도움을 드립니다.</p>
+                        <div class="tags">
+                            <span class="tag">K-WAIS-IV</span>
+                            <span class="tag">MMPI-2</span>
+                            <span class="tag">로샤</span>
+                            <span class="tag">TCI</span>
+                        </div>
+                        <button class="card-more-btn" data-modal="modal-adult-assessment">
+                            자세히 보기 <i class="ph ph-arrow-up-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- 치료: 일반 심리치료 -->
+                    <div class="service-card fade-in-up" data-category="therapy">
+                        <div class="service-icon"><i class="ph ph-heartbeat"></i></div>
+                        <span class="service-meta">치료 · 50분</span>
+                        <h3>일반 심리치료 및 상담</h3>
+                        <p>우울·불안·ADHD, 직장 및 대인관계 부적응 등 적응 문제에 대한 근거 기반 심리치료를 제공합니다.
+                            온라인 / 오프라인 모두 가능합니다.</p>
+                        <div class="tags">
+                            <span class="tag">우울</span>
+                            <span class="tag">불안</span>
+                            <span class="tag">ADHD</span>
+                            <span class="tag">대인관계</span>
+                        </div>
+                    </div>
+
+                    <!-- 치료: EMDR -->
+                    <div class="service-card fade-in-up" data-category="therapy" style="transition-delay: 0.1s;">
+                        <div class="service-icon"><i class="ph ph-waveform"></i></div>
+                        <span class="service-meta">치료 · 90분</span>
+                        <h3>EMDR 치료</h3>
+                        <p>트라우마를 비롯한 다양한 심리적 문제를 집중적으로 치료합니다.
+                            안구 운동 민감소실 재처리 기법을 통한 깊은 수준의 정서 처리 작업을 진행합니다.</p>
+                        <div class="tags">
+                            <span class="tag">트라우마</span>
+                            <span class="tag">EMDR</span>
+                        </div>
+                    </div>
+
+                    <!-- 부모교육: 우아바 -->
+                    <div class="service-card fade-in-up" data-category="parent">
+                        <div class="service-icon"><i class="ph ph-users-three"></i></div>
+                        <span class="service-meta">부모교육 · 5회기 × 2시간</span>
+                        <h3>우아바 · 우리 아이 바로 알기</h3>
+                        <p>'잘'이 아닌 '편안한' 양육을 목표로, 개인에게 맞는 실제적 양육 방법과 부모의 정체감을 다지는
+                            5회기 프로그램입니다.</p>
+                        <div class="tags">
+                            <span class="tag">우아바</span>
+                            <span class="tag">부모교육</span>
+                            <span class="tag">메타인지</span>
+                        </div>
+                        <button class="card-more-btn" data-modal="modal-wooaba">
+                            회기별 내용 <i class="ph ph-arrow-up-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- 개별 부모교육 -->
+                    <div class="service-card fade-in-up" data-category="parent" style="transition-delay: 0.1s;">
+                        <div class="service-icon"><i class="ph ph-user-list"></i></div>
+                        <span class="service-meta">개별 부모 상담</span>
+                        <h3>개별 맞춤 부모 교육</h3>
+                        <p>우리 아이의 기질과 환경에 맞춘 양육 전략과 메타인지적 접근을 개별 상담으로 제공합니다.
+                            자녀의 평가 결과에 기반한 구체적인 가이드가 제시됩니다.</p>
+                        <div class="tags">
+                            <span class="tag">맞춤 양육</span>
+                            <span class="tag">개별 상담</span>
+                        </div>
+                    </div>
+
+                    <!-- 인격성장: THIS IS ME -->
+                    <div class="service-card fade-in-up" data-category="growth">
+                        <div class="service-icon"><i class="ph ph-sparkle"></i></div>
+                        <span class="service-meta">성인 인격성장 · 6회기 × 2시간</span>
+                        <h3>THIS IS ME! · 인격 성장</h3>
+                        <p>나를 깊이 이해하고 있는 모습 그대로 수용하는 여정. 개인 프로그램과 집단 프로그램 두 형태로
+                            운영되며, 자기이해와 건강한 정체감 형성에 초점을 둡니다.</p>
+                        <div class="tags">
+                            <span class="tag">개인</span>
+                            <span class="tag">집단</span>
+                            <span class="tag">자기이해</span>
+                        </div>
+                    </div>
+
+                    <!-- 특강 -->
+                    <div class="service-card fade-in-up" data-category="growth" style="transition-delay: 0.1s;">
+                        <div class="service-icon"><i class="ph ph-microphone-stage"></i></div>
+                        <span class="service-meta">특강 · 2시간</span>
+                        <h3>부모교육 특강</h3>
+                        <p>소아~청소년 부모를 대상으로 하는 일반 부모교육 특강을 기관 및 단체 요청에 따라 진행합니다.</p>
+                        <div class="tags">
+                            <span class="tag">부모특강</span>
+                            <span class="tag">기관출강</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== FAITH & MINISTRY ========== -->
+        <section id="faith" class="faith section-padding">
+            <div class="container">
+                <div class="faith-box fade-in-up">
+                    <div class="faith-content">
+                        <span class="section-tag light">FAITH & MINISTRY</span>
+                        <h2 class="title">신앙 & 사역</h2>
+                        <p class="desc">기독교적 관점에 기반한 개인 신앙 인격 성장과 건강한 공동체를 위한 교육입니다.</p>
+
+                        <div class="programs">
+                            <div class="program-item">
+                                <h4><i class="ph ph-cross"></i>하만나</h4>
+                                <p class="program-sub">하나님이 만드신 나 바로 알기</p>
+                                <p>성경적 관점으로 나를 깊이 이해하고 신앙적·인격적으로 성장하는 5회기 프로그램입니다.
+                                    청소년, 청년, 부부, 부모 대상으로 유연하게 운영됩니다.</p>
+                                <button class="program-btn" data-modal="modal-hamanna">
+                                    회기 내용 보기 <i class="ph ph-arrow-right"></i>
+                                </button>
+                            </div>
+
+                            <div class="program-item">
+                                <h4><i class="ph ph-users"></i>신앙 공동체 사역</h4>
+                                <p class="program-sub">수련회 · 리더훈련 · 공동체훈련</p>
+                                <p>중/고/청년 수련회, 리더 및 교사 훈련, 공동체 훈련, 유아~청소년 부모교육 등을 지역 교회 현장에서
+                                    활발히 진행합니다.</p>
+                                <button class="program-btn" data-modal="modal-community">
+                                    사역 방식 보기 <i class="ph ph-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Program History Timeline -->
+                <div class="history-section fade-in-up">
+                    <div class="section-header">
+                        <h3 class="title-sub">특강 및 프로그램 이력</h3>
+                        <p class="desc">전국 교회 · 교육기관 출강 기록</p>
+                    </div>
+
+                    <div class="timeline">
+                        <div class="timeline-year">
+                            <button class="timeline-year-btn active" data-year="2026">
+                                <span class="year-label">2026</span>
+                                <i class="ph ph-caret-down"></i>
+                            </button>
+                            <ul class="timeline-list active">
+                                <li><span class="month">2월</span>공주 중앙성결교회 청소년 수련회 하만나 (자기이해)</li>
+                                <li><span class="month">2월</span>예비부부 교역자 부부교육</li>
+                            </ul>
+                        </div>
+
+                        <div class="timeline-year">
+                            <button class="timeline-year-btn" data-year="2025">
+                                <span class="year-label">2025</span>
+                                <i class="ph ph-caret-down"></i>
+                            </button>
+                            <ul class="timeline-list">
+                                <li><span class="month">11월</span>춘천 중앙성결교회 청소년 부모특강</li>
+                                <li><span class="month">8월</span>제주 열방대학교 간사 우아바 (온라인)</li>
+                                <li><span class="month">7월</span>인천 새빛교회 청년부 수련회 하만나 특강</li>
+                                <li><span class="month">6월</span>제주 열린교회 부부 하만나 & 우아바</li>
+                                <li><span class="month">3월</span>서울 대광교회 청년부 하만나 심화 (4주)</li>
+                                <li><span class="month">2월</span>서울 대광교회 청년부 수련회 하만나 특강</li>
+                            </ul>
+                        </div>
+
+                        <div class="timeline-year">
+                            <button class="timeline-year-btn" data-year="2024">
+                                <span class="year-label">2024</span>
+                                <i class="ph ph-caret-down"></i>
+                            </button>
+                            <ul class="timeline-list">
+                                <li><span class="month">6월</span>춘천 중앙감리교회 샘터 부모특강</li>
+                                <li><span class="month">3월</span>춘천 중앙감리교회 드림교회 드리머스 부모특강</li>
+                                <li><span class="month">2월</span>인천 새빛교회 청년부 수련회 하만나 특강</li>
+                            </ul>
+                        </div>
+
+                        <div class="timeline-year">
+                            <button class="timeline-year-btn" data-year="2023">
+                                <span class="year-label">2023</span>
+                                <i class="ph ph-caret-down"></i>
+                            </button>
+                            <ul class="timeline-list">
+                                <li><span class="month">9월</span>춘천 중앙감리교회 드림교회 드리머스 부모특강</li>
+                                <li><span class="month">6월</span>강릉 주의숲교회 청년부 하만나 심화 (6주)</li>
+                                <li><span class="month">5월</span>온라인 청장년 하만나 심화 프로그램 (4주)</li>
+                                <li><span class="month">4월</span>강릉 주의숲교회 청년부 하만나 심화 (4주)</li>
+                                <li><span class="month">1월</span>온라인 부부 하만나 심화 (4주)</li>
+                            </ul>
+                        </div>
+
+                        <div class="timeline-year">
+                            <button class="timeline-year-btn" data-year="2022">
+                                <span class="year-label">2022</span>
+                                <i class="ph ph-caret-down"></i>
+                            </button>
+                            <ul class="timeline-list">
+                                <li><span class="month">11월</span>온라인 부부 하만나 심화 프로그램 (4주)</li>
+                                <li><span class="month">8월</span>춘천 중앙성결교회 청소년 하만나 특강</li>
+                                <li><span class="month">7월</span>인천 참빛교회 청년부 수련회 하만나 특강</li>
+                                <li><span class="month">4월</span>온라인 ~초등 부모 대상 부모교육 (4주)</li>
+                                <li><span class="month">1월</span>제주 열방대학교 DSF 간사 하만나 특강 (온라인)</li>
+                            </ul>
+                        </div>
+
+                        <div class="timeline-year">
+                            <button class="timeline-year-btn" data-year="2021">
+                                <span class="year-label">2021</span>
+                                <i class="ph ph-caret-down"></i>
+                            </button>
+                            <ul class="timeline-list">
+                                <li><span class="month">12월</span>춘천 중앙감리교회 비전교회 하만나 특강</li>
+                                <li><span class="month">11월</span>춘천 중앙감리교회 새싹교회 리더 하만나 특강</li>
+                                <li><span class="month">9월</span>춘천 중앙감리교회 푸른교회 하만나 특강</li>
+                                <li><span class="month">7월</span>철원 감리교회 청년부 수련회 하만나 특강 (온라인)</li>
+                                <li><span class="month">5월</span>높은뜻 푸른교회 하만나 특강 (온라인) · 춘천 중앙감리교회 6교구 리더 특강</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== STORIES / BLOG ========== -->
+        <section id="stories" class="stories section-padding">
+            <div class="container">
+                <div class="section-header fade-in-up">
+                    <span class="section-tag">STORIES</span>
+                    <h2 class="title">이야기</h2>
+                    <p class="desc">심리, 육아, 신앙에 대한 따뜻한 이야기를 나눕니다.</p>
+                </div>
+
+                <div class="story-grid">
+                    <a href="#" class="story-card fade-in-up">
+                        <div class="story-thumb story-thumb-heart">
+                            <i class="ph ph-heart"></i>
+                        </div>
+                        <div class="story-body">
+                            <span class="story-category">우리 마음 이야기</span>
+                            <h3>성인의 심리적 안정을 위한 이야기</h3>
+                            <p>우울, 불안, 자기 이해, 대인관계 등 성인이 일상에서 마주하는 심리적 주제에 대한
+                                심리교육과 정보 제공 글을 모아갑니다.</p>
+                            <span class="story-link">더 읽기 <i class="ph ph-arrow-right"></i></span>
+                        </div>
+                    </a>
+
+                    <a href="#" class="story-card fade-in-up" style="transition-delay: 0.1s;">
+                        <div class="story-thumb story-thumb-child">
+                            <i class="ph ph-baby"></i>
+                        </div>
+                        <div class="story-body">
+                            <span class="story-category">우리 아이 이야기</span>
+                            <h3>부모를 위한 아이 이해 가이드</h3>
+                            <p>아동·청소년의 신경 생물·심리사회적 발달과 이에 따른 행동·정서·사고 특징에 대한
+                                부모교육 콘텐츠를 나눕니다.</p>
+                            <span class="story-link">더 읽기 <i class="ph ph-arrow-right"></i></span>
+                        </div>
+                    </a>
+
+                    <a href="#" class="story-card fade-in-up" style="transition-delay: 0.2s;">
+                        <div class="story-thumb story-thumb-faith">
+                            <i class="ph ph-cross"></i>
+                        </div>
+                        <div class="story-body">
+                            <span class="story-category">우리 신앙 이야기</span>
+                            <h3>신앙인의 자리에서 쓰는 글</h3>
+                            <p>신앙인으로서의 개인적 고백, 신앙적 관점에서의 심리교육, 그리스도인 부모를 위한
+                                자녀 육아 정보를 함께 풀어갑니다.</p>
+                            <span class="story-link">더 읽기 <i class="ph ph-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="stories-note fade-in-up">
+                    <i class="ph ph-info"></i>
+                    <span>콘텐츠가 순차적으로 업데이트됩니다. 오픈톡으로 먼저 만나보실 수 있어요.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT ========== -->
+        <section id="contact" class="contact section-padding">
+            <div class="container">
+                <div class="section-header fade-in-up">
+                    <span class="section-tag">CONTACT</span>
+                    <h2 class="title">오시는 길</h2>
+                    <p class="desc">궁금한 점이 있으시면 편하게 연락 주세요.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info fade-in-up">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="ph ph-map-pin"></i></div>
+                            <div class="contact-text">
+                                <strong>주소</strong>
+                                <p>강원도 춘천시 영서로 2169</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="ph ph-phone"></i></div>
+                            <div class="contact-text">
+                                <strong>전화번호</strong>
+                                <p><a href="tel:010-7541-0939">010-7541-0939</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="ph ph-envelope-simple"></i></div>
+                            <div class="contact-text">
+                                <strong>이메일</strong>
+                                <p><a href="mailto:nachoboo@naver.com">nachoboo@naver.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="ph ph-chat-circle-dots"></i></div>
+                            <div class="contact-text">
+                                <strong>카카오 오픈톡</strong>
+                                <p><a href="https://open.kakao.com/o/sxWxDZqi" target="_blank" rel="noopener">
+                                        open.kakao.com/o/sxWxDZqi <i class="ph ph-arrow-square-out"></i>
+                                    </a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-qr fade-in-up" style="transition-delay: 0.1s;">
+                        <div class="qr-box">
+                            <img src="assets/opentalk-qr.png" alt="JS마음상담센터 카카오 오픈톡 QR코드" />
+                            <p class="qr-caption">
+                                <i class="ph ph-qr-code"></i>
+                                QR을 스캔하여 오픈톡으로 바로 연결
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== MODALS ========== -->
+
+    <!-- 소아/청소년 심리평가 모달 -->
+    <div class="modal" id="modal-child-assessment" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-dialog">
+            <button class="modal-close" aria-label="닫기"><i class="ph ph-x"></i></button>
+            <header class="modal-header">
+                <span class="modal-tag">심리평가</span>
+                <h3>소아 / 청소년 심리평가</h3>
+                <p>약 2~3시간 소요 · 치료적 진단 + 자녀 이해 및 맞춤 양육</p>
+            </header>
+            <div class="modal-body">
+                <div class="modal-block">
+                    <h4><i class="ph ph-target"></i>평가 목적</h4>
+                    <ul>
+                        <li><strong>치료</strong> — 심리적 문제에 대한 정확한 진단 및 치료 방향 제공</li>
+                        <li><strong>자녀 이해</strong> — 발달, 신경학적·인지적 자원, 기질·성격 파악을 통한 맞춤 양육 방향 제공</li>
+                    </ul>
+                </div>
+
+                <div class="modal-block">
+                    <h4><i class="ph ph-child"></i>아동 (~초등) 검사 구성</h4>
+                    <div class="tag-cloud">
+                        <span class="tag">BGT</span><span class="tag">K-WISC-V</span><span class="tag">HTP</span>
+                        <span class="tag">SCT</span><span class="tag">KFD</span><span class="tag">KSD</span>
+                        <span class="tag">로샤</span><span class="tag">TAT</span><span class="tag">STROOP</span>
+                        <span class="tag">CCTT</span><span class="tag">PATy-2</span><span class="tag">TCI</span>
+                        <span class="tag">CDI</span><span class="tag">STAIC</span><span class="tag">FFT</span>
+                        <span class="tag">SADS</span><span class="tag">IGUESS</span><span class="tag">CAT</span>
+                    </div>
+                    <p class="modal-note">* 부모 검사: MMPI-2, SCT, PAT-2</p>
+                </div>
+
+                <div class="modal-block">
+                    <h4><i class="ph ph-student"></i>청소년 (중·고) 검사 구성</h4>
+                    <div class="tag-cloud">
+                        <span class="tag">BGT</span><span class="tag">K-WISC-V / K-WAIS-IV</span>
+                        <span class="tag">HTP</span><span class="tag">SCT</span><span class="tag">KFD</span>
+                        <span class="tag">KSD</span><span class="tag">로샤</span><span class="tag">TAT</span>
+                        <span class="tag">STROOP</span><span class="tag">CCTT</span><span class="tag">PATy-2</span>
+                        <span class="tag">TCI</span><span class="tag">MMPI-A</span><span class="tag">CAT</span>
+                        <span class="tag">FFT</span><span class="tag">BDI</span><span class="tag">STAI</span>
+                        <span class="tag">SADS</span><span class="tag">PSS</span><span class="tag">IGUESS</span>
+                    </div>
+                    <p class="modal-note">* 부모 검사: MMPI-2, SCT, PAT-2</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 학습/진로 심리평가 모달 -->
+    <div class="modal" id="modal-career-assessment" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-dialog">
+            <button class="modal-close" aria-label="닫기"><i class="ph ph-x"></i></button>
+            <header class="modal-header">
+                <span class="modal-tag">학습·진로 평가</span>
+                <h3>학습 방향 및 진로 설정</h3>
+                <p>능력 · 흥미 · 가치관 · 학습 전략 · 환경을 통합적으로 분석</p>
+            </header>
+            <div class="modal-body">
+                <div class="modal-block">
+                    <h4><i class="ph ph-target"></i>평가 축</h4>
+                    <div class="pill-grid">
+                        <div class="pill">능력</div>
+                        <div class="pill">흥미</div>
+                        <div class="pill">가치관</div>
+                        <div class="pill">학습 전략</div>
+                    </div>
+                    <p class="modal-note">학습 전략은 개인 요인(메타인지·정서·동기)과 환경 요인(학습 환경 등)으로 구분하여 평가합니다.</p>
+                </div>
+
+                <div class="modal-block">
+                    <h4><i class="ph ph-child"></i>아동 (~초등) 검사 구성</h4>
+                    <div class="tag-cloud">
+                        <span class="tag">BGT</span><span class="tag">K-WISC-V</span><span class="tag">SCT</span>
+                        <span class="tag">CCTT</span><span class="tag">PATy-2</span><span class="tag">PAT-2</span>
+                        <span class="tag">TCI</span><span class="tag">CAT</span><span class="tag">MLST-2</span>
+                        <span class="tag">홀랜드 진로적성</span><span class="tag">KIM'S 관리기능·기억력</span>
+                    </div>
+                </div>
+
+                <div class="modal-block">
+                    <h4><i class="ph ph-student"></i>청소년 (중·고) 검사 구성</h4>
+                    <div class="tag-cloud">
+                        <span class="tag">BGT</span><span class="tag">K-WISC-V / K-WAIS-IV</span>
+                        <span class="tag">SCT</span><span class="tag">PATy-2</span><span class="tag">TCI</span>
+                        <span class="tag">MMPI-A</span><span class="tag">CAT</span>
+                        <span class="tag">KIM'S 관리기능·기억력</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 성인 심리평가 모달 -->
+    <div class="modal" id="modal-adult-assessment" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-dialog">
+            <button class="modal-close" aria-label="닫기"><i class="ph ph-x"></i></button>
+            <header class="modal-header">
+                <span class="modal-tag">성인 심리평가</span>
+                <h3>성인 종합 심리평가</h3>
+                <p>약 2~3시간 소요</p>
+            </header>
+            <div class="modal-body">
+                <div class="modal-block">
+                    <h4><i class="ph ph-target"></i>평가 목적</h4>
+                    <ul>
+                        <li><strong>치료</strong> — 심리적 문제에 대한 정확한 진단 및 치료 방향 제공</li>
+                        <li><strong>개인 이해</strong> — 발달, 신경학적·인지적 자원, 기질·성격 파악을 통한
+                            자기 이해 및 대처 전략 제공</li>
+                    </ul>
+                </div>
+                <div class="modal-block">
+                    <h4><i class="ph ph-list-checks"></i>주요 구성</h4>
+                    <div class="tag-cloud">
+                        <span class="tag">K-WAIS-IV</span><span class="tag">MMPI-2</span>
+                        <span class="tag">BGT</span><span class="tag">HTP</span><span class="tag">SCT</span>
+                        <span class="tag">로샤</span><span class="tag">TAT</span><span class="tag">TCI</span>
+                        <span class="tag">BDI-II</span><span class="tag">STAI</span>
+                    </div>
+                    <p class="modal-note">* 의뢰 사유 및 상태에 따라 구성이 유연하게 조정됩니다.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 우아바 모달 -->
+    <div class="modal" id="modal-wooaba" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-dialog modal-lg">
+            <button class="modal-close" aria-label="닫기"><i class="ph ph-x"></i></button>
+            <header class="modal-header">
+                <span class="modal-tag">부모교육</span>
+                <h3>우아바 · 우리 아이 바로 알기</h3>
+                <p>5회기 · 각 2시간 · 강의 1h + 실습 1h</p>
+            </header>
+            <div class="modal-body">
+                <div class="modal-block">
+                    <h4><i class="ph ph-target"></i>프로그램 목표</h4>
+                    <ul>
+                        <li>'잘'이 아닌 '편안한' 양육을 하도록</li>
+                        <li>개인에게 맞는 실제적 양육 방법 습득 → 효능감 증진, 부모-자녀 좋은 습관 형성</li>
+                        <li>'그리스도인 부모'로서의 구체적 방향성 정하기 (신앙 버전)</li>
+                    </ul>
+                </div>
+
+                <div class="session-list">
+                    <div class="session-item">
+                        <div class="session-num">1</div>
+                        <div class="session-detail">
+                            <h5>우리 아이 바로 알기</h5>
+                            <p><strong>심리교육</strong> — 연령별 신체·심리사회적 발달, 양육법 예시, 일반적 양육 기준</p>
+                            <p><strong>실습</strong> — 내게 적용 가능한 방법 찾아보기 (메타인지)</p>
+                        </div>
+                    </div>
+                    <div class="session-item">
+                        <div class="session-num">2</div>
+                        <div class="session-detail">
+                            <h5>미운 오리 새끼</h5>
+                            <p><strong>심리교육</strong> — 기질 특성 이해, 관리 기능별 강·약점 이해</p>
+                            <p><strong>실습</strong> — 기질·관리 기능 특성에 맞춘 양육 전략 (메타인지)</p>
+                        </div>
+                    </div>
+                    <div class="session-item">
+                        <div class="session-num">3</div>
+                        <div class="session-detail">
+                            <h5>보고 싶은 것만 보여요</h5>
+                            <p><strong>심리교육</strong> — 부모가 갖는 흔한 오해와 왜곡, 구별하기 (감정 vs 행동 / 통제 가능 vs 불가능 / 가능한 것 vs 원하는 것)
+                            </p>
+                            <p><strong>실습</strong> — 갈등 상황에서의 인지적 왜곡 수정, 현실 가능한 전략 세우기</p>
+                        </div>
+                    </div>
+                    <div class="session-item">
+                        <div class="session-num">4</div>
+                        <div class="session-detail">
+                            <h5>안전기지 만들기</h5>
+                            <p><strong>심리교육</strong> — 아이의 '안전기지' + 부모의 '안전기지' (엄마가 행복해야 아이가 행복하다)</p>
+                            <p><strong>실습</strong> — 긍정적인 시간 공유 방법, 부모의 안전기지 만들기 전략</p>
+                        </div>
+                    </div>
+                    <div class="session-item">
+                        <div class="session-num">5</div>
+                        <div class="session-detail">
+                            <h5>방향 정하기</h5>
+                            <p><strong>심리교육</strong> — '부모'로서의 자아정체감 (feat. 빛과 소금), '지각된' 양육태도의 중요성 (PAT 검사 · 초등생 이상)
+                            </p>
+                            <p><strong>실습</strong> — 일반 & 그리스도인 부모로서의 태도 및 실천 전략 짜기</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-block">
+                    <h4><i class="ph ph-flask"></i>적용 이론 · 도구</h4>
+                    <div class="tag-cloud">
+                        <span class="tag">발달심리</span><span class="tag">수용전념치료</span>
+                        <span class="tag">메타인지</span><span class="tag">자기심리학</span>
+                        <span class="tag">EMDR</span><span class="tag">TCI</span>
+                        <span class="tag">부모 양육태도 검사</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 하만나 모달 -->
+    <div class="modal" id="modal-hamanna" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-dialog modal-lg">
+            <button class="modal-close" aria-label="닫기"><i class="ph ph-x"></i></button>
+            <header class="modal-header">
+                <span class="modal-tag">신앙 · 인격 성장</span>
+                <h3>하만나 · 하나님이 만드신 나 바로 알기</h3>
+                <p>5회기 · 각 2시간 · 강의 1h + 실습 1h · 각 회기별 과제(마인드 맵)</p>
+            </header>
+            <div class="modal-body">
+                <div class="modal-block">
+                    <h4><i class="ph ph-target"></i>프로그램 목적</h4>
+                    <p>자기 이해 & 삶의 목표·방향성 증진을 위한 신앙 & 인격 성숙.
+                        하나님의 피조물로서 나의 생물학적 특성을 비롯한 나를 이해하고, 하나님과 친밀감을 높이며,
+                        빛과 소금으로서 삶의 명확한 방향성을 찾아가기 위함입니다.</p>
+
+                    <p class="modal-sub-title">기대 효과</p>
+                    <ul>
+                        <li>신앙 성숙 (하나님과의 친밀감 증진)</li>
+                        <li>안정적인 자아정체감 형성 및 심리적 안정</li>
+                        <li>삶의 명확한 목표의식 증진</li>
+                    </ul>
+                </div>
+
+                <!-- Tabs -->
+                <div class="tabs" data-tabs>
+                    <div class="tab-nav">
+                        <button class="tab-btn active" data-tab="youth">청년 · 성인</button>
+                        <button class="tab-btn" data-tab="teen">청소년</button>
+                    </div>
+
+                    <div class="tab-panel active" data-panel="youth">
+                        <div class="session-list">
+                            <div class="session-item">
+                                <div class="session-num">1</div>
+                                <div class="session-detail">
+                                    <h5>하나님이 만드신 나 이해하기</h5>
+                                    <p class="session-sub">내 안에 미운 오리새끼</p>
+                                    <p><strong>목적</strong> — 생물학적 특성과 삶에서의 반응 이해 (자기 이해 증진), 하나님이 날 만드신 목적 이해 (자기 사랑)
+                                    </p>
+                                    <p><strong>내용</strong> — 기질의 4가지 차원, 각 기질에 따른 강·약점</p>
+                                    <p><strong>과제</strong> — 내 기질의 강/약점 실제 경험 작성, 약점 보완 전략 세우기</p>
+                                </div>
+                            </div>
+                            <div class="session-item">
+                                <div class="session-num">2</div>
+                                <div class="session-detail">
+                                    <h5>기질 통합 및 왜곡된 신념 수정하기</h5>
+                                    <p class="session-sub">보고 싶은 것만 보여요</p>
+                                    <p><strong>내용</strong> — 선택적 주의, 흔한 인지적 왜곡 12가지, 대처 전략(메타인지·범주화/추론·한계 설정)</p>
+                                    <p><strong>과제</strong> — 기질 강약점 통합, 나의 인지적 왜곡 이해, 상황 맞춤 한계 설정</p>
+                                </div>
+                            </div>
+                            <div class="session-item">
+                                <div class="session-num">3</div>
+                                <div class="session-detail">
+                                    <h5>안전기지 만들기 (행복)</h5>
+                                    <p class="session-sub">자족하기를 배웠노라</p>
+                                    <p><strong>내용</strong> — 행복의 2가지 축(감정·인지), 행복의 필수조건(감사)</p>
+                                    <p><strong>과제</strong> — 감정으로서의 행복 경험 세분화 일기, 감사 일기</p>
+                                </div>
+                            </div>
+                            <div class="session-item">
+                                <div class="session-num">4</div>
+                                <div class="session-detail">
+                                    <h5>나는 누구인가? · 공적 정체감</h5>
+                                    <p class="session-sub">빛과 소금</p>
+                                    <p><strong>내용</strong> — 그리스도의 자아 정체감, 공적 정체감의 역할</p>
+                                    <p><strong>과제</strong> — 정체감 세분화, 각 정체감에 따른 비전 세우기 & 실천 전략</p>
+                                </div>
+                            </div>
+                            <div class="session-item">
+                                <div class="session-num">5</div>
+                                <div class="session-detail">
+                                    <h5>그리스도인 · 사적 정체감</h5>
+                                    <p class="session-sub">친밀감</p>
+                                    <p><strong>내용</strong> — 있는 모습 그대로의 나 알아가기, 하나님과의 관계 바로 이해하기</p>
+                                    <p><strong>과제</strong> — 개인 신앙 훈련을 위한 목표 및 전략 세우기</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-panel" data-panel="teen">
+                        <p class="modal-intro">청소년기는 뇌·신체 발달과 자아정체감 형성이 핵심 과제인 중요한 시기입니다.
+                            '나는 누구인가?'에 대한 질문과 '그리스도인'으로서의 정체감을 함께 다룹니다.</p>
+                        <div class="session-list">
+                            <div class="session-item">
+                                <div class="session-num">1</div>
+                                <div class="session-detail">
+                                    <h5>하나님이 만드신 나 이해하기</h5>
+                                    <p class="session-sub">내 안에 미운 오리새끼</p>
+                                    <p><strong>내용</strong> — 기질의 4가지 차원, 각 기질의 강·약점</p>
+                                    <p><strong>과제</strong> — 활동·또래관계·학습 등에서의 강/약점 경험 작성, 보완 전략</p>
+                                </div>
+                            </div>
+                            <div class="session-item">
+                                <div class="session-num">2</div>
+                                <div class="session-detail">
+                                    <h5>기질 통합 및 왜곡된 신념 수정하기</h5>
+                                    <p class="session-sub">보고 싶은 것만 보여요</p>
+                                    <p><strong>내용</strong> — 선택적 주의, 인지적 왜곡 12가지, 메타인지 대처 전략, 한계 설정</p>
+                                    <p><strong>과제</strong> — 기질 통합, 인지 왜곡 이해, 상황 맞춤 한계 설정</p>
+                                </div>
+                            </div>
+                            <div class="session-item">
+                                <div class="session-num">3</div>
+                                <div class="session-detail">
+                                    <h5>행복</h5>
+                                    <p class="session-sub">자족하기를 배웠노라</p>
+                                    <p><strong>내용</strong> — 행복의 2가지 축, 감사의 필수성</p>
+                                    <p><strong>과제</strong> — 행복 경험 세분화 일기, 감사 일기</p>
+                                </div>
+                            </div>
+                            <div class="session-item">
+                                <div class="session-num">4</div>
+                                <div class="session-detail">
+                                    <h5>직업의 세계</h5>
+                                    <p class="session-sub">밸런스 게임</p>
+                                    <p><strong>내용</strong> — 직업 선택의 필수 조건: 흥미·능력·가치관</p>
+                                    <p><strong>과제</strong> — 나의 흥미·달란트·중요 기준 탐색</p>
+                                </div>
+                            </div>
+                            <div class="session-item">
+                                <div class="session-num">5</div>
+                                <div class="session-detail">
+                                    <h5>나는 누구인가? · 그리스도인</h5>
+                                    <p class="session-sub">빛과 소금 · 친밀감</p>
+                                    <p><strong>내용</strong> — 공적 정체감 + 사적 정체감, 하나님과의 관계 바로 이해하기</p>
+                                    <p><strong>과제</strong> — 정체감 세분화, 비전 세우기, 개인 신앙 훈련 목표</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-block">
+                    <h4><i class="ph ph-flask"></i>적용 이론</h4>
+                    <div class="tag-cloud">
+                        <span class="tag">발달심리</span><span class="tag">임상심리</span>
+                        <span class="tag">긍정심리</span><span class="tag">인지행동치료</span>
+                        <span class="tag">수용전념치료</span><span class="tag">심리도식치료</span>
+                        <span class="tag">EMDR</span><span class="tag">메타인지</span>
+                    </div>
+                </div>
+
+                <div class="modal-block">
+                    <h4><i class="ph ph-clipboard-text"></i>함께 사용되는 검사 도구</h4>
+                    <ul>
+                        <li><strong>TCI</strong> — 기질 및 성격 검사 (각 5,000원)</li>
+                        <li><strong>SCT</strong> — 문장 완성 검사 (무료)</li>
+                        <li><strong>홀랜드 직업 적성검사</strong> — 진로 탐색 (5,000원)</li>
+                    </ul>
+                    <p class="modal-note">* 검사는 온라인 개별 진행됩니다.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 신앙 공동체 사역 모달 -->
+    <div class="modal" id="modal-community" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-dialog">
+            <button class="modal-close" aria-label="닫기"><i class="ph ph-x"></i></button>
+            <header class="modal-header">
+                <span class="modal-tag">신앙 공동체</span>
+                <h3>신앙 공동체 사역</h3>
+                <p>특강 · 수련회 · 리더 훈련 · 부모교육</p>
+            </header>
+            <div class="modal-body">
+                <div class="modal-block">
+                    <h4><i class="ph ph-gear"></i>진행 방식</h4>
+                    <ul>
+                        <li><strong>특강</strong> — 2시간</li>
+                        <li><strong>개인 & 집단 프로그램</strong> — 4~8시간</li>
+                        <li><strong>형태</strong> — 온라인 / 오프라인 모두 가능</li>
+                    </ul>
+                </div>
+                <div class="modal-block">
+                    <h4><i class="ph ph-users-four"></i>대상 및 주제</h4>
+                    <ul>
+                        <li>중/고/청년 수련회 — 청소년·청년 대상 자기이해와 정체감</li>
+                        <li>리더 & 교사 훈련 — 나에게 맞는 사역 전략 및 한계 설정</li>
+                        <li>공동체 훈련 — 서로의 다름과 유사성을 이해하고 공동체로 부르신 이유 찾기</li>
+                        <li>유아 ~ 청소년 부모 교육</li>
+                    </ul>
+                </div>
+                <div class="modal-block">
+                    <h4><i class="ph ph-sparkle"></i>추천 활용</h4>
+                    <p>각종 워크샵, 수련회 프로그램으로 추천합니다. 공동체의 필요와 일정에 맞추어 내용과 시간을 조정해 드립니다.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-info">
+                    <h3><i class="ph ph-leaf"></i> JS마음상담센터</h3>
+                    <p class="footer-slogan">THIS IS ME! · 괜찮아</p>
+                    <p class="footer-desc">내 자신을 이해하고 그대로 수용하며 편안해질 수 있길.</p>
+                </div>
+                <div class="footer-contact">
+                    <p><i class="ph ph-map-pin"></i> 강원도 춘천시 영서로 2169</p>
+                    <p><i class="ph ph-phone"></i> 010-7541-0939</p>
+                    <p><i class="ph ph-envelope-simple"></i> nachoboo@naver.com</p>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2026 JS마음상담센터. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to top -->
+    <button class="scroll-top" aria-label="맨 위로">
+        <i class="ph ph-arrow-up"></i>
+    </button>
+
+    <!-- JS Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
