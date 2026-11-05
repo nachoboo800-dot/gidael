@@ -1,5 +1,5 @@
-/* 기존 webfontworld 주소는 글꼴을 내려주지 않아, 버전을 고정한 CDN에서 직접 읽는다 */
-@font-face { font-family: "GmarketSans"; font-weight: 500; font-display: swap; src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff") format("woff"); }
+/* 글자를 줄인 파일이라 제목에 새 글자를 쓰면 다시 만든다: pyftsubset GmarketSansMedium.woff --text-file=<글자목록> --flavor=woff2 (원본: noonfonts_2001@1.1, 라이선스: assets/fonts/LICENSE.txt) */
+@font-face { font-family: "GmarketSans"; font-weight: 500; font-display: swap; src: url("./assets/fonts/GmarketSansMedium.subset.woff2") format("woff2"); }
 :root {
   --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
   --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;

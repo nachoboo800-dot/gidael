@@ -2,7 +2,7 @@
  * paper: oklch(98.8% 0.003 85) · accent: oklch(43.7% 0.050 154) · display: GmarketSans · body: Noto Sans KR · hero: Corridor · nav: floating pill · footer: statement · signature: 괜찮아 set at the largest size on the page
  * axes: light/geometric-sans/chromatic-green · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, no photograph yet, so the centre's own sentence carries the first screen and the program list comes straight after it */
-/* Hallmark · dropped https://unpkg.com/@phosphor-icons/web · the same library is now loaded at the pinned version 2.1.2 so an upstream release cannot break the icons */
+/* Hallmark · dropped https://unpkg.com/@phosphor-icons/web · the seven icons in use are now inline, so the page loads no icon library or icon font */
 /* Hallmark · reworded "성인의 심리적 안정을 위한 이야기" to "우리 마음 이야기" · 54 names the category line, so the category is the heading and this line stays as the sentence beneath it */
 /* Hallmark · reworded "부모를 위한 아이 이해 가이드" to "우리 아이 이야기" · 54 names the category line, so the category is the heading and this line stays as the sentence beneath it */
 /* Hallmark · reworded "신앙인의 자리에서 쓰는 글" to "우리 신앙 이야기" · 54 names the category line, so the category is the heading and this line stays as the sentence beneath it */
@@ -25,7 +25,7 @@ h4, h5 { margin: 0; font-family: var(--font-display); font-weight: var(--display
 h1, h2 { line-height: 1.2; }
 h2 { color: var(--color-accent); }
 button { color: inherit; cursor: pointer; }
-.ph { line-height: 1; }
+.ic { display: inline-block; flex: none; width: 1em; height: 1em; fill: currentColor; vertical-align: -0.125em; }
 
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 48px; padding: 0 var(--space-lg); border: var(--rule-hair) solid var(--color-accent); border-radius: var(--radius-pill); font-weight: 500; text-decoration: none; white-space: nowrap; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
 .btn:active, .filter-btn:active, .card-more-btn:active, .program-btn:active, .scroll-top:active { transform: translateY(1px); }
@@ -118,8 +118,8 @@ button { color: inherit; cursor: pointer; }
 .timeline-year:last-child { border-bottom: var(--rule-hair) solid var(--color-rule); }
 .timeline-year-btn { display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 52px; padding: var(--space-2xs) var(--space-xs); border: 0; background: transparent; text-align: left; transition: background-color var(--dur-short) var(--ease-out); }
 .timeline-year-btn:hover { background: var(--color-paper-2); }
-.timeline-year-btn .ph { transition: transform var(--dur-short) var(--ease-out); }
-.timeline-year-btn.active .ph { transform: rotate(180deg); }
+.timeline-year-btn .ic { transition: transform var(--dur-short) var(--ease-out); }
+.timeline-year-btn.active .ic { transform: rotate(180deg); }
 .year-label { font-family: var(--font-display); font-size: var(--text-title); font-weight: var(--display-weight); font-variant-numeric: tabular-nums; }
 .timeline-list { padding: 0 var(--space-xs) var(--space-md); }
 .js .timeline-list:not(.active) { display: none; }
@@ -144,7 +144,7 @@ button { color: inherit; cursor: pointer; }
 .contact-text-value { font-family: var(--font-display); font-size: var(--text-title); }
 .contact-text-value a { color: var(--color-accent); text-underline-offset: 0.2em; white-space: nowrap; }
 .contact-text-value a[href^="tel:"] { color: var(--color-point); font-weight: 500; }
-.contact-text-value .ph { font-size: var(--text-md); vertical-align: baseline; }
+.contact-text-value .ic { font-size: var(--text-md); vertical-align: baseline; }
 .qr-box { justify-self: end; width: min(100%, 20rem); }
 .qr-box img { width: 100%; border-radius: var(--radius-card); }
 .qr-caption { display: flex; align-items: center; justify-content: center; gap: var(--space-xs); margin-top: var(--space-sm); color: var(--color-ink-2); text-align: center; }
