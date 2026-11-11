@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jsmaeum.netlify.app/</loc></url>
-  <url><loc>https://jsmaeum.netlify.app/posts/</loc></url>
+  <url><loc>https://jsmaeum.netlify.app/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jsmaeum.netlify.app/posts/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jsmaeum.netlify.app/posts/2026-12-01-child-meltdown/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jsmaeum.netlify.app/posts/2026-11-24-guilty-rest/</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://jsmaeum.netlify.app/posts/2026-11-17-rejection-letter/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://jsmaeum.netlify.app/posts/2026-11-10-comparison-feed/</loc><lastmod>2026-11-10</lastmod></url>
 </urlset>

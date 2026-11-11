@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>인스타 속 친구들이 다 앞서가는 것 같을 때 | JS마음상담센터</title>
+    <meta name="description" content="피드 속 친구들의 소식에 나만 뒤처진 것 같아 마음이 무거운 대학생에게. 비교가 생기는 이유를 이해하고, 1분 '닻 내리기'로 지금 여기로 돌아오는 법을 소개해요.">
+    <link rel="canonical" href="https://jsmaeum.netlify.app/posts/2026-11-10-comparison-feed/">
+    <meta property="og:site_name" content="JS마음상담센터">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:title" content="인스타 속 친구들이 다 앞서가는 것 같을 때 | JS마음상담센터">
+    <meta property="og:description" content="피드 속 친구들의 소식에 나만 뒤처진 것 같아 마음이 무거운 대학생에게. 비교가 생기는 이유를 이해하고, 1분 '닻 내리기'로 지금 여기로 돌아오는 법을 소개해요.">
+    <meta property="og:url" content="https://jsmaeum.netlify.app/posts/2026-11-10-comparison-feed/">
+    <meta property="og:type" content="article">
+    <meta property="article:published_time" content="2026-11-10">
+    <meta property="og:image" content="https://jsmaeum.netlify.app/posts/2026-11-10-comparison-feed/cards/card-01.jpg">
+    <meta property="og:image:width" content="1080">
+    <meta property="og:image:height" content="1350">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+    <link rel="alternate" type="application/rss+xml" title="JS마음상담센터 마음 글" href="../../feed.xml">
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="stylesheet" href="../../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="subpage">
+    <svg hidden aria-hidden="true"><symbol id="ic-leaf" viewBox="0 0 256 256"><path d="M223.45,40.07a8,8,0,0,0-7.52-7.52C139.8,28.08,78.82,51,52.82,94a87.09,87.09,0,0,0-12.76,49c.57,15.92,5.21,32,13.79,47.85l-19.51,19.5a8,8,0,0,0,11.32,11.32l19.5-19.51C81,210.73,97.09,215.37,113,215.94q1.67.06,3.33.06A86.93,86.93,0,0,0,162,203.18C205,177.18,227.93,116.21,223.45,40.07ZM153.75,189.5c-22.75,13.78-49.68,14-76.71.77l88.63-88.62a8,8,0,0,0-11.32-11.32L65.73,179c-13.19-27-13-54,.77-76.71,22.09-36.47,74.6-56.44,141.31-54.06C210.2,114.89,190.22,167.41,153.75,189.5Z"/></symbol><symbol id="ic-list" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></symbol><symbol id="ic-x" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></symbol><symbol id="ic-caret-down" viewBox="0 0 256 256"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></symbol><symbol id="ic-arrow-square-out" viewBox="0 0 256 256"><path d="M224,104a8,8,0,0,1-16,0V59.32l-66.33,66.34a8,8,0,0,1-11.32-11.32L196.68,48H152a8,8,0,0,1,0-16h64a8,8,0,0,1,8,8Zm-40,24a8,8,0,0,0-8,8v72H48V80h72a8,8,0,0,0,0-16H48A16,16,0,0,0,32,80V208a16,16,0,0,0,16,16H176a16,16,0,0,0,16-16V136A8,8,0,0,0,184,128Z"/></symbol><symbol id="ic-qr-code" viewBox="0 0 256 256"><path d="M104,40H56A16,16,0,0,0,40,56v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V56A16,16,0,0,0,104,40Zm0,64H56V56h48v48Zm0,32H56a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V152A16,16,0,0,0,104,136Zm0,64H56V152h48v48ZM200,40H152a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V56A16,16,0,0,0,200,40Zm0,64H152V56h48v48Zm-64,72V144a8,8,0,0,1,16,0v32a8,8,0,0,1-16,0Zm80-16a8,8,0,0,1-8,8H184v40a8,8,0,0,1-8,8H144a8,8,0,0,1,0-16h24V144a8,8,0,0,1,16,0v8h24A8,8,0,0,1,216,160Zm0,32v16a8,8,0,0,1-16,0V192a8,8,0,0,1,16,0Z"/></symbol><symbol id="ic-arrow-up" viewBox="0 0 256 256"><path d="M205.66,117.66a8,8,0,0,1-11.32,0L136,59.31V216a8,8,0,0,1-16,0V59.31L61.66,117.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0l72,72A8,8,0,0,1,205.66,117.66Z"/></symbol></svg>
+    <nav class="navbar" aria-label="주 메뉴">
+        <div class="nav-container">
+            <a href="../../" class="logo">
+                <svg class="ic" aria-hidden="true"><use href="#ic-leaf"/></svg>
+                JS마음상담센터
+            </a>
+            <div class="nav-links">
+                <a href="../../#home" class="nav-link">홈</a>
+                <a href="../../#services" class="nav-link">상담/프로그램</a>
+                <a href="../../#about" class="nav-link">센터장 소개</a>
+                <a href="../../#faith" class="nav-link">신앙 & 사역</a>
+                <a href="../../#stories" class="nav-link">이야기</a>
+                <a href="../../posts/" class="nav-link active" aria-current="page">마음 글</a>
+                <a href="../../#contact" class="nav-link">오시는 길</a>
+            </div>
+            <div class="nav-actions">
+                <a href="../../#contact" class="btn primary">상담 문의</a>
+                <button type="button" class="mobile-menu-btn" aria-label="메뉴 열기" aria-expanded="false">
+                    <svg class="ic" aria-hidden="true"><use href="#ic-list"/></svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-menu-overlay">
+        <div class="mobile-menu">
+            <button type="button" class="mobile-close-btn" aria-label="메뉴 닫기">
+                <svg class="ic" aria-hidden="true"><use href="#ic-x"/></svg>
+            </button>
+            <div class="mobile-links">
+                <a href="../../#home" class="mobile-link">홈</a>
+                <a href="../../#services" class="mobile-link">상담/프로그램</a>
+                <a href="../../#about" class="mobile-link">센터장 소개</a>
+                <a href="../../#faith" class="mobile-link">신앙 & 사역</a>
+                <a href="../../#stories" class="mobile-link">이야기</a>
+                <a href="../../posts/" class="mobile-link active" aria-current="page">마음 글</a>
+                <a href="../../#contact" class="mobile-link">오시는 길</a>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <article class="post">
+            <header class="post-head">
+                <p class="post-crumb"><a href="../">마음 글</a></p>
+                <p class="post-chips"><span class="chip">대학생</span><span class="chip"><abbr title="수용전념치료">ACT</abbr> 현재 순간</span><span class="chip"><abbr title="자비중심치료">CFT</abbr> 위협 체계</span></p>
+                <h1 class="post-title">인스타 속 친구들이 다 앞서가는 것 같을 때</h1>
+                <p class="lead post-summary">피드 속 친구들의 소식에 나만 뒤처진 것 같아 마음이 무거운 대학생에게. 비교가 생기는 이유를 이해하고, 1분 '닻 내리기'로 지금 여기로 돌아오는 법을 소개해요.</p>
+                <p class="post-date"><time datetime="2026-11-10">2026년 11월 10일</time> · JS마음상담센터</p>
+            </header>
+
+            <div class="prose">
+<p>밤 열두 시, 과제 창을 띄워 놓고 잠깐 휴대폰을 집어 들었어요. 피드에는 교환학생을 간 동기의 노을 사진, 공모전에서 상을 받았다는 선배의 소식, 인턴 합격을 축하하는 친구의 글이 줄줄이 올라옵니다. 엄지손가락은 계속 화면을 내리는데 마음은 점점 무거워져요. &#39;다들 저렇게 잘 사는데 나는 뭐 하고 있지?&#39;</p>
+<h2>비교는 마음의 오래된 습관이에요</h2>
+<p>남과 나를 견주는 건 이상한 일이 아니에요. 사람은 무리 속에서 살아남아야 했기 때문에, 내가 어디쯤 서 있는지 확인하려는 마음이 아주 오래전부터 몸에 새겨져 있어요. 자비중심치료(CFT)를 만든 심리학자 폴 길버트는 우리 마음에 위험을 알리는 &#39;위협 체계&#39;가 있다고 설명해요. 뒤처질지 모른다는 신호가 오면 이 경보가 울리고, 가슴이 답답해지고, 생각은 더 빨라집니다.</p>
+<p>비교가 꼭 나쁜 것만도 아니에요. 잘하는 친구를 보며 자극을 받고 내 방향을 찾을 때도 있으니까요. 어려움은 비교가 끝없이 이어지면서 나를 깎아내리는 쪽으로만 흐를 때 생겨요. 그럴 때 마음은 쉬지 못하고, 눈앞의 과제도 손에 잘 잡히지 않아요.</p>
+<p>문제는 휴대폰 속 비교가 공정하지 않다는 거예요. 우리는 내 하루의 모든 장면과 다른 사람의 가장 빛나는 한 장면을 나란히 놓고 견줍니다. 경보가 자주 울릴 수밖에 없어요. 그러니 비교하는 나를 탓하기보다 &#39;아, 지금 내 경보가 울리고 있구나&#39; 하고 알아차리는 데서 시작해 보면 좋겠어요.</p>
+<h2>생각은 미래와 과거로, 몸은 지금 여기에</h2>
+<p>비교가 시작되면 마음은 금세 다른 시간으로 떠납니다. &#39;이대로면 졸업하고 아무것도 못 할 거야&#39; 하는 미래로, &#39;그때 그 대외활동을 했어야 했는데&#39; 하는 과거로요. 그런데 그 순간에도 내 몸은 여전히 책상 앞 의자에 앉아 있어요.</p>
+<p>수용전념치료(ACT)에서는 이렇게 생각에 끌려간 마음을 &#39;지금 이 순간&#39;으로 데려오는 연습을 중요하게 여겨요. 생각을 억지로 멈추라는 뜻은 아니에요. 머릿속이 텅 비어야 하는 것도 아니고요. 생각은 계속 떠들어도 괜찮아요. 다만 그 소리에 휩쓸려 떠내려가는 대신, 발을 땅에 딛고 지금 무엇을 하고 있는지 다시 보는 거예요. 그러면 &#39;나는 뒤처졌다&#39;는 문장이 하나의 생각으로 보이기 시작하고, 내가 고를 수 있는 다음 행동도 눈에 들어옵니다.</p>
+<p>예를 들어 &#39;또 나만 뒤처졌네&#39; 하는 생각이 들 때 &#39;아, 비교 이야기가 또 시작됐구나&#39; 하고 이름을 붙여 보는 것만으로도 생각과 나 사이에 작은 틈이 생겨요. 그 틈이 있어야 &#39;그래서 지금 나는 뭘 하고 싶지?&#39;라는 질문을 던질 수 있어요.</p>
+<h2>지금 해 볼 작은 연습: 1분 닻 내리기</h2>
+<p>화면을 내리다 마음이 무거워졌다면, 휴대폰을 잠깐 엎어 두고 1분만 이렇게 해 보세요. 심리학자 러스 해리스가 소개한 &#39;닻 내리기&#39; 연습을 짧게 줄인 방법이에요.</p>
+<ol>
+<li><strong>알아차리기</strong>: 지금 떠오른 생각과 느낌에 이름을 붙여요. &quot;&#39;나만 뒤처졌다&#39;는 생각이 있네. 가슴이 조이는 느낌도 있네.&quot;</li>
+<li><strong>몸으로 돌아오기</strong>: 발바닥으로 바닥을 꾹 눌러 보고, 의자에 닿은 등과 엉덩이를 느껴 보세요. 천천히 숨을 내쉬면서 어깨도 내려 봅니다.</li>
+<li><strong>주변 둘러보기</strong>: 눈에 보이는 것 세 가지, 들리는 소리 두 가지를 찾아보세요. 스탠드 불빛, 노트북 팬 소리, 창밖 자동차 소리 같은 것들이요.</li>
+<li><strong>다음 한 가지 고르기</strong>: 이제 &#39;지금 여기&#39;에서 할 수 있는 작은 일 하나를 골라요. 과제 첫 문단 쓰기, 물 한 잔 마시기, 그냥 잠자리에 들기도 좋아요.</li>
+</ol>
+<p>생각이 다시 끌고 가면 몇 번이고 돌아오면 돼요. 한 번에 잘되지 않는 게 당연하고, 돌아오는 그 순간이 바로 연습이에요. 이 연습은 피드를 볼 때만이 아니라 발표 차례를 기다릴 때, 시험지를 받기 직전, 잠들기 전 걱정이 많아질 때도 쓸 수 있어요. 몇 번 되풀이하다 보면 마음이 떠내려가는 순간을 조금 더 빨리 알아차리게 돼요.</p>
+<h2>내 속도로 걸어도 괜찮아요</h2>
+<p>친구의 소식이 부러운 마음은 어쩌면 나도 그만큼 잘 살고 싶다는 바람의 다른 얼굴일지 몰라요. 부러움을 없애려 애쓰기보다 그 마음을 조용히 인정하고, 오늘 내 자리에서 할 수 있는 한 걸음으로 다시 눈을 돌려 보세요. 남의 하이라이트가 아니라 내 하루가 내 삶이니까요.</p>
+<p>휴대폰을 무조건 멀리하라는 이야기는 아니에요. 친구의 기쁜 소식을 축하하는 마음과 부러운 마음은 함께 있을 수 있어요. 다만 피드를 닫았을 때 내 마음이 어떤지 한 번쯤 살펴봐 주세요. 자주 무거워진다면 보는 시간을 조금 줄여 보는 것도 나를 돌보는 방법이에요.</p>
+<p>비교하는 생각이 너무 자주, 너무 오래 나를 붙잡아 일상이 힘들어졌다면 혼자 버티지 않아도 괜찮아요. 전문가와 함께 마음을 천천히 살펴보는 시간도 도움이 될 수 있어요.</p>
+            </div>
+
+            <section class="post-section" aria-labelledby="post-cards-title">
+                <h2 id="post-cards-title" class="post-section-title">카드뉴스로 보기</h2>
+                <p class="post-section-note">옆으로 넘겨 보세요. 모두 7장입니다.</p>
+                <ol class="card-strip" tabindex="0" aria-label="카드뉴스 7장, 좌우로 넘겨 보기">
+                    <li><img src="cards/card-01.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="1번 카드. 다들 앞서가는 것 같을 때. 비교에 지친 밤, 지금으로 돌아오기"></li>
+                    <li><img src="cards/card-02.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="2번 카드. 밤 열두 시의 피드. 교환학생, 공모전, 인턴 합격 스크롤할수록 무거워지는 마음 '나는 뭐 하고 있지?'"></li>
+                    <li><img src="cards/card-03.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="3번 카드. 비교는 마음의 경보예요. 뒤처질까 봐 울리는 위협 체계 고장이 아니라 오래된 습관이에요. 다만 피드 속 비교는 불공평해요."></li>
+                    <li><img src="cards/card-04.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="4번 카드. 마음은 미래로, 몸은 여기. '이대로면 아무것도 못 할 거야' 생각을 멈추지 않아도 괜찮아요. 발을 딛고 지금으로 돌아와요."></li>
+                    <li><img src="cards/card-05.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="5번 카드. 1분 닻 내리기. ① 생각에 이름 붙이기 ② 발바닥으로 바닥 누르기 ③ 보이는 것 셋, 들리는 것 둘 ④ 지금 할 일 하나 고르기"></li>
+                    <li><img src="cards/card-06.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="6번 카드. 내 속도로 걸어도 괜찮아요. 남의 하이라이트 말고 오늘 내 자리의 한 걸음"></li>
+                    <li><img src="cards/card-07.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="7번 카드. JS마음상담센터 안내"></li>
+                </ol>
+            </section>
+            <section class="post-section" aria-labelledby="post-short-title">
+                <h2 id="post-short-title" class="post-section-title">1분 영상</h2>
+                <video class="post-video" controls preload="none" playsinline width="1080" height="1920" poster="cards/card-01.jpg">
+                    <source src="short.mp4" type="video/mp4">
+                    <track kind="captions" src="short.vtt" srclang="ko" label="한국어 자막">
+                    <a href="short.mp4">영상 파일 열기</a>
+                </video>
+            </section>
+            <aside class="post-cta" aria-labelledby="post-cta-title">
+                <h2 id="post-cta-title" class="post-section-title">이야기를 나누고 싶다면</h2>
+                <p>JS마음상담센터는 춘천·홍천에서 심리평가와 심리상담을 합니다. 정신건강 임상심리사 1급 센터장이 지금의 마음을 함께 살펴봅니다.</p>
+                <a href="../../#contact" class="btn primary">상담 문의</a>
+            </aside>
+
+            <aside class="post-crisis" aria-labelledby="post-crisis-title">
+                <h2 id="post-crisis-title" class="post-crisis-title">지금 많이 위험하다고 느껴진다면</h2>
+                <p>혼자 견디지 말고 바로 전화해 주세요. 24시간 연결됩니다.</p>
+                <ul class="crisis-list">
+                    <li><span>자살예방상담</span> <a href="tel:109">109</a></li>
+                    <li><span>정신건강위기상담</span> <a href="tel:1577-0199">1577-0199</a></li>
+                    <li><span>청소년상담</span> <a href="tel:1388">1388</a></li>
+                    <li><span>응급</span> <span class="crisis-nums"><a href="tel:119">119</a> · <a href="tel:112">112</a></span></li>
+                </ul>
+            </aside>
+
+            <p class="post-back"><a href="../">글 목록으로 돌아가기</a></p>
+        </article>
+        <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "인스타 속 친구들이 다 앞서가는 것 같을 때",
+      "description": "피드 속 친구들의 소식에 나만 뒤처진 것 같아 마음이 무거운 대학생에게. 비교가 생기는 이유를 이해하고, 1분 '닻 내리기'로 지금 여기로 돌아오는 법을 소개해요.",
+      "datePublished": "2026-11-10",
+      "dateModified": "2026-11-10",
+      "inLanguage": "ko-KR",
+      "url": "https://jsmaeum.netlify.app/posts/2026-11-10-comparison-feed/",
+      "mainEntityOfPage": "https://jsmaeum.netlify.app/posts/2026-11-10-comparison-feed/",
+      "image": [
+        "https://jsmaeum.netlify.app/posts/2026-11-10-comparison-feed/cards/card-01.jpg"
+      ],
+      "keywords": "비교, 대학생활, SNS, 현재 순간, 현재 순간, 위협 체계",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "대학생"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "JS마음상담센터",
+        "url": "https://jsmaeum.netlify.app/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "JS마음상담센터",
+        "url": "https://jsmaeum.netlify.app/"
+      }
+    }
+        </script>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="footer-desc">내 자신을 이해하고 그대로 수용하며 편안해질 수 있길.</p>
+            <div class="footer-main">
+                <div class="footer-info">
+                    <h2 class="footer-logo">JS마음상담센터</h2>
+                    <p class="footer-slogan">THIS IS ME! · 괜찮아, 내 모습 그대로 편안해지길</p>
+                </div>
+                <div class="footer-contact">
+                    <p>강원도 춘천시 영서로 2169</p>
+                    <p>010-7541-0939</p>
+                    <p>nachoboo@naver.com</p>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2026 JS마음상담센터</p>
+            </div>
+        </div>
+    </footer>
+
+    <button type="button" class="scroll-top" aria-label="맨 위로">
+        <svg class="ic" aria-hidden="true"><use href="#ic-arrow-up"/></svg>
+    </button>
+
+    <script src="../../script.js"></script>
+    <script src="../../posts.js"></script>
+</body>
+
+</html>
