@@ -67,6 +67,8 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     const observer = new IntersectionObserver((entries, obs) => {
+        // 관찰이 실제로 돌 때만 숨김을 켠다(styles.css .reveal) — 스크립트나 관찰이 멈추면 글자는 그대로 보인다
+        document.documentElement.classList.add('reveal');
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 entry.target.classList.add('visible');
