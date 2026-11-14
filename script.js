@@ -52,20 +52,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // shadow
         navbar.classList.toggle('is-scrolled', scrollY > 50);
-
-        // active link highlight
-        let current = '';
-        const navHeight = navbar.offsetHeight;
-        sections.forEach(section => {
-            const sectionTop = section.offsetTop - navHeight - 50;
-            if (scrollY >= sectionTop) current = section.id;
-        });
-        navLinks.forEach(link => {
-            link.classList.remove('active');
-            if (link.getAttribute('href') === `#${current}`) {
-                link.classList.add('active');
-            }
-        });
     }
 
     window.addEventListener('scroll', updateNavbar);
@@ -89,6 +75,13 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }, observerOptions);
 
+    // 카드도 차례로 떠오르게: 형제 순서만큼 조금씩 늦게, 끝나면 표시를 지워 올림 효과와 겹치지 않게
+    document.querySelectorAll('.overview-card, .service-card, .about-card, .program-item, .story-card, .contact-item, .qr-box, .timeline-year').forEach(el => {
+        const i = [...el.parentElement.children].indexOf(el);
+        el.style.setProperty('--d', `${Math.min(i, 5) * 70}ms`);
+        el.classList.add('fade-in-up');
+        el.addEventListener('transitionend', () => { el.classList.remove('fade-in-up', 'visible'); el.style.removeProperty('--d'); }, { once: true });
+    });
     document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
 
     /* ============================================
