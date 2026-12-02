@@ -1,8 +1,9 @@
 /* ============================================
-   JS마음상담센터 — Interactions
+   기댈언덕 상담센터 & 부설 AI 연구센터 — Interactions
 ============================================ */
 
 document.addEventListener('DOMContentLoaded', () => {
+    if (window.GidaelI18n) window.GidaelI18n.init();
 
     /* ============================================
        1. MOBILE MENU TOGGLE
@@ -78,7 +79,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }, observerOptions);
 
     // 카드도 차례로 떠오르게: 형제 순서만큼 조금씩 늦게, 끝나면 표시를 지워 올림 효과와 겹치지 않게
-    document.querySelectorAll('.overview-card, .service-card, .about-card, .program-item, .story-card, .contact-item, .qr-box, .timeline-year').forEach(el => {
+    document.querySelectorAll('.overview-card, .ai-card, .service-card, .about-card, .program-item, .story-card, .contact-item, .qr-box, .timeline-year').forEach(el => {
         const i = [...el.parentElement.children].indexOf(el);
         el.style.setProperty('--d', `${Math.min(i, 5) * 70}ms`);
         el.classList.add('fade-in-up');
