@@ -474,3 +474,52 @@ button { color: inherit; cursor: pointer; }
 @media (max-width: 40rem) { .hero-word { font-size: min(13vw, 4.5rem); } }
 html[lang="en"] .hero-word { font-size: min(10vw, 6rem); }
 @media (max-width: 40rem) { html[lang="en"] .hero-word { font-size: 12vw; } }
+
+/* ---------- 2026-12-10: B2B SaaS 보강 — 도입 형태 표, 사업자 정보, 법적 고지 페이지 ---------- */
+/* 넓은 표는 좁은 화면에서 가로로 넘긴다 */
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table-wrap table { width: 100%; border-collapse: collapse; background: var(--color-paper); }
+
+.plan-table, .company-table table, .legal-table { font-size: var(--text-sm); }
+.plan-table th, .plan-table td,
+.company-table th, .company-table td,
+.legal-table th, .legal-table td { padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--color-rule); text-align: left; vertical-align: top; }
+.plan-table thead th { background: var(--color-paper-2); font-weight: 600; color: var(--color-ink); white-space: nowrap; }
+.plan-table tbody th { font-weight: 600; color: var(--color-ink); white-space: nowrap; }
+.plan-table td, .company-table td, .legal-table td { color: var(--color-ink-2); }
+
+.adoption { padding-block: var(--section-gap-s); background: var(--color-paper-2); border-top: 1px solid var(--color-rule); }
+.adoption .table-wrap { margin-top: var(--space-lg); border: 1px solid var(--color-rule); border-radius: var(--radius-card); overflow: hidden; }
+.adoption .product-note { margin-top: var(--space-lg); }
+
+.about-biz { padding-block: var(--section-gap-s); background: var(--color-paper-2); border-top: 1px solid var(--color-rule); }
+.company-table { border: 1px solid var(--color-rule); border-radius: var(--radius-card); background: var(--color-paper); overflow: hidden; }
+.company-table th { width: 12rem; font-weight: 600; color: var(--color-ink); background: var(--color-paper-2); }
+
+/* 법적 고지 페이지: 한 언어만 보이고, KO/EN 토글로 바뀐다 */
+html[lang="ko"] [data-lang-block="en"], html[lang="en"] [data-lang-block="ko"] { display: none; }
+.legal { padding-block: var(--section-gap-s); background: var(--color-paper); }
+.legal-container { max-width: 78ch; }
+.legal h1 { font-size: var(--text-section); line-height: 1.25; }
+.legal .legal-meta { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(--color-muted); }
+.legal .legal-lead { margin-top: var(--space-lg); padding: var(--space-md) var(--space-lg); border-left: 3px solid var(--color-accent); background: var(--color-paper-2); color: var(--color-ink-2); }
+.legal h2 { margin-top: var(--space-xl); font-size: var(--text-lg); color: var(--color-ink); }
+.legal h2 + p, .legal h2 + ul, .legal h2 + .table-wrap { margin-top: var(--space-sm); }
+.legal p { color: var(--color-ink-2); }
+.legal ul { margin: var(--space-sm) 0 0; padding-left: 1.1rem; color: var(--color-ink-2); }
+.legal li { margin-top: var(--space-2xs); }
+.legal strong { color: var(--color-ink); font-weight: 600; }
+.legal .table-wrap { margin-top: var(--space-sm); border: 1px solid var(--color-rule); border-radius: var(--radius-card); }
+.legal-table th { width: 14rem; font-weight: 600; color: var(--color-ink); background: var(--color-paper-2); }
+.legal .legal-foot { margin-top: var(--space-2xl); padding-top: var(--space-md); border-top: 1px solid var(--color-rule); }
+
+/* 푸터 법적 고지 링크 */
+.footer-legal { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-lg); margin-top: var(--space-md); font-size: var(--text-xs); }
+.footer-legal a { color: var(--color-on-accent-2); text-decoration: underline; text-underline-offset: 0.2em; }
+.footer-legal a:hover { color: var(--color-accent-ink); }
+
+@media (max-width: 60rem) {
+  .company-table th, .legal-table th { width: auto; }
+  .plan-table th, .plan-table td, .company-table th, .company-table td,
+  .legal-table th, .legal-table td { padding: var(--space-xs) var(--space-sm); }
+}
