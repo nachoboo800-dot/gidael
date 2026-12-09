@@ -44,12 +44,12 @@
             'footer.copy': '© 2026 기댈언덕 상담센터 & 부설 AI 연구센터',
 
             'home.heroBadge': 'Clinical AI software · Gangneung, Korea',
-            'home.heroTitle': '임상심리 전문가가 직접 만든 <span class="hero-word">멘탈헬스 AI</span> 매일 쓰는 소프트웨어',
+            'home.heroTitle': '임상심리 전문가가 직접 만든 <span class="hero-word">멘탈헬스</span> AI 소프트웨어',
             'home.heroSub': '기댈언덕 상담센터 &amp; 부설 AI 연구센터. 정신건강 임상심리사 1급이 개발하는 <strong>심리평가 자동화·임상 워크플로 AI</strong>와, 학습·일상의 실행력을 높이는 <strong>메타인지 프로그램</strong>을 만듭니다.<br><span class="hero-en">Clinical mental-health AI software — assessment automation, clinician workflow, and metacognition-based learning &amp; daily-execution programs. Built and used by a licensed clinical psychologist.</span>',
             'home.heroCta1': '제품 살펴보기',
             'home.heroCta2': '도입 · 협업 문의',
 
-            'home.productsBadge': 'Software products &amp; clinical practice',
+            'home.productsBadge': 'Software products & clinical practice',
             'home.productsTitle': '우리가 만드는 것',
             'home.productsDesc': '임상 현장의 병목에서 출발한 두 개의 소프트웨어와, 그 소프트웨어를 가장 먼저 쓰는 임상 서비스. 만들고, 쓰고, 다시 고칩니다.',
             'home.p1Eyebrow': 'Clinical assessment platform',
@@ -226,7 +226,7 @@
             'svc.c9Desc': '소아~청소년 부모를 대상으로 하는 일반 부모교육 특강을 기관 및 단체 요청에 따라 진행합니다.',
 
             'about.title': '회사 소개 · 리더십',
-            'about.lead': '기댈언덕 상담센터 &amp; 부설 AI 연구센터 · 대표 조준성',
+            'about.lead': '기댈언덕 상담센터 & 부설 AI 연구센터 · 대표 조준성',
             'about.introTitle': '회사 소개',
             'about.introList': '<li>임상심리 전문성이 있는 <strong>소프트웨어 개발 기업</strong>입니다. 업종: 정보통신업 / 응용 소프트웨어 개발 및 공급업(722000).</li><li>만드는 것: 임상심리사 AI 워크플로 플랫폼, AI 치료·학습 전략·실행력 프로그램.</li><li>2026년 11월 강원특별자치도 강릉시에서 개업했습니다(사업자등록번호 167-01-04247). 외부 투자 없이 대표가 직접 개발합니다.</li><li>같은 건물에서 임상 현장을 함께 운영하며, 제품을 그 현장에서 먼저 씁니다.</li>',
             'about.c1Title': '자격 및 학력',
@@ -237,7 +237,7 @@
             'about.c3List': '<li>현 강릉 율곡병원</li><li>현 강원 광역 아동학대 피해 병원 자문위원 및 심리평가</li><li>강릉 국군병원</li><li>서초/강동/춘천 허그맘 허그인</li><li>하남 마리 정신건강의학과</li><li>춘천 마음숲 정신건강의학과</li><li>목동 정신건강의학과</li><li>초록우산 아동보호 전문기관 심리평가</li>',
             'about.c4Title': '강의 및 사역',
             'about.c4List': '<li>기독교 대한 감리회 권사</li><li>청년부 특강 및 부부/부모교육 수십 회 출강</li><li>하만나 · 우아바 프로그램 리드</li><li>전국 교회·수련회 신앙 인격 성장 특강 다수</li>',
-            'about.faithTitle': '신앙 &amp; 사역',
+            'about.faithTitle': '신앙 & 사역',
             'about.faithDesc': '기독교적 관점에 기반한 개인 신앙 인격 성장과 건강한 공동체를 위한 교육입니다.',
             'about.p1Title': '하만나',
             'about.p1Sub': '하나님이 만드신 나 바로 알기',
@@ -283,12 +283,12 @@
             'footer.copy': '© 2026 Gidael Counseling Center & AI Research Institute',
 
             'home.heroBadge': 'Clinical AI software · Gangneung, Korea',
-            'home.heroTitle': 'Built by a clinical psychologist <span class="hero-word">Mental-health AI</span> we use every day',
+            'home.heroTitle': 'Built by a clinical psychologist <span class="hero-word">Mental-health</span> AI software, used every day',
             'home.heroSub': 'Gidael Counseling Center &amp; AI Research Institute. We build <strong>assessment automation and clinical workflow AI</strong> for psychologists, and <strong>metacognition programs</strong> for learning and daily execution — as software, not as a counselling agency.<br><span class="hero-en">Clinical mental-health AI software: scoring, clinician review, report drafting, and everyday execution coaching. Built and used by a licensed clinical psychologist in Gangneung, Korea.</span>',
             'home.heroCta1': 'See the products',
             'home.heroCta2': 'Adoption & partnerships',
 
-            'home.productsBadge': 'Software products &amp; clinical practice',
+            'home.productsBadge': 'Software products & clinical practice',
             'home.productsTitle': 'What we build',
             'home.productsDesc': 'Two software products that start from clinical bottlenecks, and the practice that uses them first. We build, we use, we rebuild.',
             'home.p1Eyebrow': 'Clinical assessment platform',
@@ -465,7 +465,7 @@
             'svc.c9Desc': 'Workshops on child and adolescent development for schools, organisations and community groups on request.',
 
             'about.title': 'Company & leadership',
-            'about.lead': 'Gidael Counseling Center &amp; AI Research Institute · Founder Junseong Jo',
+            'about.lead': 'Gidael Counseling Center & AI Research Institute · Founder Junseong Jo',
             'about.introTitle': 'The company',
             'about.introList': '<li>A <strong>software company</strong> with clinical-psychology expertise. Industry: information and communications / application software development and supply (722000).</li><li>What we build: an AI workflow platform for clinical psychologists, and a therapy · learning · execution program.</li><li>Opened November 2026 in Gangneung, Gangwon-do, Korea (Business Reg. No. 167-01-04247). Bootstrapped; the founder writes the software.</li><li>We also run the clinical practice next door, and the products are used there first.</li>',
             'about.c1Title': 'Credentials & education',

@@ -465,3 +465,8 @@ button { color: inherit; cursor: pointer; }
   .product-grid, .steps, .principles { grid-template-columns: minmax(0, 1fr); }
   .product-card { padding: var(--space-lg); }
 }
+
+/* 첫 화면 큰 단어: 한글은 네 글자, 영문은 단어가 길어 크기를 따로 잡는다 */
+@media (max-width: 40rem) { .hero-word { font-size: min(13vw, 4.5rem); } }
+html[lang="en"] .hero-word { font-size: min(10vw, 6rem); }
+@media (max-width: 40rem) { html[lang="en"] .hero-word { font-size: 12vw; } }
