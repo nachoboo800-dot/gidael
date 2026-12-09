@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>JS마음상담센터 마음 글</title>
-    <link>https://jsmaeum.netlify.app/posts/</link>
-    <description>춘천·홍천 JS마음상담센터의 심리교육 글. 대학생, 취준생, 직장인, 부모님을 위해 수용전념치료와 자비중심치료의 관점으로 씁니다.</description>
+    <title>기댈언덕 상담센터 마음 글</title>
+    <link>https://gidael.co.kr/posts/</link>
+    <description>강릉 기댈언덕 상담센터의 심리교육 글. 대학생, 취준생, 직장인, 부모님을 위해 수용전념치료와 자비중심치료의 관점으로 씁니다.</description>
     <language>ko</language>
-    <atom:link href="https://jsmaeum.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://gidael.co.kr/feed.xml" rel="self" type="application/rss+xml"/>
     <lastBuildDate>Wed, 11 Nov 2026 00:00:00 GMT</lastBuildDate>
     <item>
       <title>인스타 속 친구들이 다 앞서가는 것 같을 때</title>
-      <link>https://jsmaeum.netlify.app/posts/2026-11-10-comparison-feed/</link>
-      <guid isPermaLink="true">https://jsmaeum.netlify.app/posts/2026-11-10-comparison-feed/</guid>
+      <link>https://gidael.co.kr/posts/2026-11-10-comparison-feed/</link>
+      <guid isPermaLink="true">https://gidael.co.kr/posts/2026-11-10-comparison-feed/</guid>
       <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
       <description>피드 속 친구들의 소식에 나만 뒤처진 것 같아 마음이 무거운 대학생에게. 비교가 생기는 이유를 이해하고, 1분 &apos;닻 내리기&apos;로 지금 여기로 돌아오는 법을 소개해요.</description>
       <category>대학생</category>
@@ -18,12 +18,12 @@
       <category>대학생활</category>
       <category>SNS</category>
       <category>현재 순간</category>
-      <enclosure url="https://jsmaeum.netlify.app/posts/2026-11-10-comparison-feed/cards/card-01.jpg" length="96943" type="image/jpeg"/>
+      <enclosure url="https://gidael.co.kr/posts/2026-11-10-comparison-feed/cards/card-01.jpg" length="96943" type="image/jpeg"/>
     </item>
     <item>
       <title>불합격 문자를 받은 날, 나에게 건네는 말</title>
-      <link>https://jsmaeum.netlify.app/posts/2026-11-17-rejection-letter/</link>
-      <guid isPermaLink="true">https://jsmaeum.netlify.app/posts/2026-11-17-rejection-letter/</guid>
+      <link>https://gidael.co.kr/posts/2026-11-17-rejection-letter/</link>
+      <guid isPermaLink="true">https://gidael.co.kr/posts/2026-11-17-rejection-letter/</guid>
       <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
       <description>불합격 소식 뒤에 따라오는 &apos;역시 나는 안 돼&apos;라는 목소리에 지친 취준생에게. 생각을 생각으로 보는 탈융합과, 친구에게 하듯 나를 대하는 자기자비 연습을 소개해요.</description>
       <category>취준생</category>
@@ -31,12 +31,12 @@
       <category>불합격</category>
       <category>자기비난</category>
       <category>자기자비</category>
-      <enclosure url="https://jsmaeum.netlify.app/posts/2026-11-17-rejection-letter/cards/card-01.jpg" length="86584" type="image/jpeg"/>
+      <enclosure url="https://gidael.co.kr/posts/2026-11-17-rejection-letter/cards/card-01.jpg" length="86584" type="image/jpeg"/>
     </item>
     <item>
       <title>쉬는 날에도 마음은 출근해 있을 때</title>
-      <link>https://jsmaeum.netlify.app/posts/2026-11-24-guilty-rest/</link>
-      <guid isPermaLink="true">https://jsmaeum.netlify.app/posts/2026-11-24-guilty-rest/</guid>
+      <link>https://gidael.co.kr/posts/2026-11-24-guilty-rest/</link>
+      <guid isPermaLink="true">https://gidael.co.kr/posts/2026-11-24-guilty-rest/</guid>
       <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
       <description>주말에도 업무 메신저를 열고, 쉬면서도 죄책감이 드는 직장인에게. 마음의 세 가지 체계로 쉼이 어려운 이유를 살피고, 내 가치를 지키는 쉼을 고르는 연습을 소개해요.</description>
       <category>직장인</category>
@@ -44,12 +44,12 @@
       <category>쉼</category>
       <category>죄책감</category>
       <category>가치</category>
-      <enclosure url="https://jsmaeum.netlify.app/posts/2026-11-24-guilty-rest/cards/card-01.jpg" length="94285" type="image/jpeg"/>
+      <enclosure url="https://gidael.co.kr/posts/2026-11-24-guilty-rest/cards/card-01.jpg" length="94285" type="image/jpeg"/>
     </item>
     <item>
       <title>아이의 감정 폭발 앞에서 흔들리는 나에게</title>
-      <link>https://jsmaeum.netlify.app/posts/2026-12-01-child-meltdown/</link>
-      <guid isPermaLink="true">https://jsmaeum.netlify.app/posts/2026-12-01-child-meltdown/</guid>
+      <link>https://gidael.co.kr/posts/2026-12-01-child-meltdown/</link>
+      <guid isPermaLink="true">https://gidael.co.kr/posts/2026-12-01-child-meltdown/</guid>
       <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
       <description>아이가 소리를 지르며 폭발할 때 함께 흔들리고, 지나고 나면 자책하는 부모에게. 내 감정에 자리를 내어 주는 수용과, 지혜롭고 따뜻한 나를 불러오는 연습을 소개해요.</description>
       <category>부모</category>
@@ -57,7 +57,7 @@
       <category>초등학생</category>
       <category>감정조절</category>
       <category>수용</category>
-      <enclosure url="https://jsmaeum.netlify.app/posts/2026-12-01-child-meltdown/cards/card-01.jpg" length="100034" type="image/jpeg"/>
+      <enclosure url="https://gidael.co.kr/posts/2026-12-01-child-meltdown/cards/card-01.jpg" length="100034" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
