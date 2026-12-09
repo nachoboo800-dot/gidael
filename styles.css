@@ -445,7 +445,11 @@ button { color: inherit; cursor: pointer; }
 .product-card .tags { margin-top: var(--space-2xs); }
 .product-card .tag { background: var(--color-paper-2); border: 1px solid var(--color-rule); font-size: var(--text-xs); }
 .product-status { margin-top: var(--space-2xs); font-size: var(--text-xs); color: var(--color-accent); }
-.product-card .card-more-btn { display: inline-flex; align-items: center; justify-self: start; align-self: end; margin-top: var(--space-xs); padding: 0 var(--space-md); color: var(--color-accent); font-weight: 500; text-decoration: none; }
+.product-card .card-more-btn { display: inline-flex; align-items: center; grid-column: auto; grid-row: auto; justify-self: start; align-self: end; margin-top: var(--space-xs); padding: 0 var(--space-md); color: var(--color-accent); font-weight: 500; text-decoration: none; }
+.product-more { align-self: end; margin-top: var(--space-sm); font-size: var(--text-sm); font-weight: 500; color: var(--color-accent); text-decoration: none; }
+.product-more::after { content: " \2192"; display: inline-block; transition: transform var(--dur-short) var(--ease-out); }
+.product-card:hover .product-more { text-decoration: underline; }
+.product-card:hover .product-more::after { transform: translateX(4px); }
 .product-note { max-width: 70ch; margin-top: var(--space-xl); padding-top: var(--space-md); border-top: 1px solid var(--color-rule); font-size: var(--text-sm); color: var(--color-ink-2); }
 
 .method { padding-block: var(--section-gap); background: var(--color-paper-2); }
