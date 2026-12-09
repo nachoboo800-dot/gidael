@@ -85,7 +85,7 @@
             'home.p3Tag2': '심리치료',
             'home.p3Tag3': '부모교육',
             'home.p3More': '임상 서비스 보기',
-            'home.productNote': '채점·보고서 파이프라인은 현재 병원과 자체 센터의 실제 평가 업무에서 사용하고 있습니다. 기관 도입용 파일럿을 함께할 센터·병원·학교상담 기관을 찾습니다.',
+            'home.productNote': '채점·보고서 파이프라인은 현재 강원 지역 정신건강의학과 병원 1곳(비공개)과 자체 센터(강릉)의 실제 평가 업무에서 사용하고 있습니다. 기관 도입용 파일럿을 함께할 센터·병원·학교상담 기관을 찾습니다.',
 
             'home.howTitle': '작동 방식',
             'home.howDesc': '채점에서 보고서까지, 한 기록 안에서. 판단은 임상가가 하고, 소프트웨어는 서류와 반복 작업을 덜어냅니다.<br><span class="hero-en">One record from raw responses to a signed report — the clinician judges, the software does the arithmetic and the typing.</span>',
@@ -366,7 +366,7 @@
             'home.p3Tag2': 'Therapy',
             'home.p3Tag3': 'Parenting programs',
             'home.p3More': 'Clinical services',
-            'home.productNote': 'The scoring and reporting pipeline runs today on live assessment work at a hospital and at our own centre. We are looking for clinics, hospitals and school-counselling services to pilot institutional use with.',
+            'home.productNote': 'The scoring and reporting pipeline runs today on live assessment work at one psychiatric hospital in Gangwon (undisclosed) and at our own centre in Gangneung. We are looking for clinics, hospitals and school-counselling services to pilot institutional use with.',
 
             'home.howTitle': 'How it works',
             'home.howDesc': 'From raw responses to a signed report, inside one record. The clinician judges; the software takes the arithmetic and the typing.',
