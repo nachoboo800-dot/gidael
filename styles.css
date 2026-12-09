@@ -523,3 +523,8 @@ html[lang="ko"] [data-lang-block="en"], html[lang="en"] [data-lang-block="ko"] {
   .plan-table th, .plan-table td, .company-table th, .company-table td,
   .legal-table th, .legal-table td { padding: var(--space-xs) var(--space-sm); }
 }
+
+/* 회사 소개 카드: 목록이 한 덩어리로 붙어 보이지 않게 점 표시와 간격 */
+.about-card ul { display: grid; gap: var(--space-xs); }
+.about-card li { position: relative; padding-block: 0; padding-left: var(--space-md); }
+.about-card li::before { content: ""; position: absolute; left: 0; top: 0.78em; width: 5px; height: 5px; border-radius: 50%; background: var(--color-accent); }
