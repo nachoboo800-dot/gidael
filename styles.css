@@ -506,7 +506,7 @@ html[lang="ko"] [data-lang-block="en"], html[lang="en"] [data-lang-block="ko"] {
 .legal h2 { margin-top: var(--space-xl); font-size: var(--text-lg); color: var(--color-ink); }
 .legal h2 + p, .legal h2 + ul, .legal h2 + .table-wrap { margin-top: var(--space-sm); }
 .legal p { color: var(--color-ink-2); }
-.legal ul { margin: var(--space-sm) 0 0; padding-left: 1.1rem; color: var(--color-ink-2); }
+.legal ul { margin: var(--space-sm) 0 0; padding-left: 1.25rem; list-style: disc; color: var(--color-ink-2); }
 .legal li { margin-top: var(--space-2xs); }
 .legal strong { color: var(--color-ink); font-weight: 600; }
 .legal .table-wrap { margin-top: var(--space-sm); border: 1px solid var(--color-rule); border-radius: var(--radius-card); }
