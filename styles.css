@@ -307,8 +307,8 @@ button { color: inherit; cursor: pointer; }
   .modal-header { padding: var(--space-lg) var(--space-md) var(--space-md); }
   .modal-body { padding: var(--space-md) var(--space-md) var(--space-xl); }
 }
+@media (max-width: 30rem) { .nav-actions .btn { display: none; } }
 @media (max-width: 23rem) {
-  .nav-actions .btn { display: none; }
   .contact-text-value { font-size: var(--text-md); }
 }
 @media (prefers-reduced-motion: reduce) {
