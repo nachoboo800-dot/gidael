@@ -312,7 +312,15 @@
             'contact.phoneValue': '010-2931-0939',
             'contact.emailLabel': '공식 이메일',
             'contact.kakaoLabel': '카카오 오픈톡',
-            'contact.qrCaption': 'QR을 스캔하여 오픈톡으로 바로 연결'
+            'contact.qrCaption': 'QR을 스캔하여 오픈톡으로 바로 연결',
+            'inq.title': '초기상담 문의 남기기',
+            'inq.note': '남겨 주시면 영업일 하루 안에 연락드립니다.',
+            'inq.name': '이름', 'inq.phone': '연락처', 'inq.kind': '문의 종류',
+            'inq.kind1': '심리평가', 'inq.kind2': '심리상담', 'inq.kind3': '제품 도입 · 협업',
+            'inq.time': '연락받기 편한 시간', 'inq.msg': '문의 내용 (한두 줄)',
+            'inq.agree': '연락을 위한 개인정보(이름·연락처·문의 내용) 수집·이용에 동의합니다.',
+            'inq.privacy': '개인정보처리방침', 'inq.send': '문의 보내기',
+            'inq.crisis': '지금 많이 위험하다고 느껴진다면 기다리지 말고 전화해 주세요.'
         },
         en: {
             'nav.brand': 'Gidael Counseling & AI',
@@ -593,7 +601,15 @@
             'contact.phoneValue': '+82-10-2931-0939',
             'contact.emailLabel': 'Official email',
             'contact.kakaoLabel': 'Kakao OpenTalk',
-            'contact.qrCaption': 'Scan the QR code to open Kakao OpenTalk'
+            'contact.qrCaption': 'Scan the QR code to open Kakao OpenTalk',
+            'inq.title': 'Leave an enquiry',
+            'inq.note': 'We will contact you within one business day.',
+            'inq.name': 'Name', 'inq.phone': 'Phone', 'inq.kind': 'Enquiry type',
+            'inq.kind1': 'Psychological assessment', 'inq.kind2': 'Counselling', 'inq.kind3': 'Product adoption · partnership',
+            'inq.time': 'Best time to reach you', 'inq.msg': 'Your enquiry (a line or two)',
+            'inq.agree': 'I agree to the collection and use of my name, phone number and enquiry for the purpose of contacting me.',
+            'inq.privacy': 'Privacy policy', 'inq.send': 'Send enquiry',
+            'inq.crisis': 'If you feel you are in danger right now, please call without waiting.'
         }
     };
 

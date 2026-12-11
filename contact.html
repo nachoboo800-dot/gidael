@@ -14,12 +14,12 @@
     <script>document.documentElement.classList.add('js');</script>
 
     <!-- CSS -->
-    <link rel="stylesheet" href="styles.css?v=20261210f">
+    <link rel="stylesheet" href="styles.css?v=20261211a">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600&display=swap"
         rel="stylesheet">
 
 </head>
@@ -118,6 +118,49 @@
                             <p class="contact-text-value"><a href="https://open.kakao.com/o/sxWxDZqi" target="_blank" rel="noopener">open.kakao.com/o/sxWxDZqi <svg class="ic" aria-hidden="true"><use href="#ic-arrow-square-out"/></svg></a></p>
                         </div>
                     </div>
+
+                    <!-- 초기상담 문의 양식: 받는 곳은 script.js의 INQUIRY_ENDPOINT(구글 Apps Script) -->
+                    <form class="inquiry" id="inquiry-form" novalidate>
+                        <h3 class="inquiry-title" data-i18n="inq.title">초기상담 문의 남기기</h3>
+                        <p class="inquiry-note" data-i18n="inq.note">남겨 주시면 영업일 하루 안에 연락드립니다.</p>
+                        <div class="inquiry-row">
+                            <label>
+                                <span data-i18n="inq.name">이름</span>
+                                <input type="text" name="name" autocomplete="name" required maxlength="40" />
+                            </label>
+                            <label>
+                                <span data-i18n="inq.phone">연락처</span>
+                                <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required maxlength="20" pattern="[0-9+\- ]{9,20}" />
+                            </label>
+                        </div>
+                        <div class="inquiry-row">
+                            <label>
+                                <span data-i18n="inq.kind">문의 종류</span>
+                                <select name="kind" required>
+                                    <option value="심리평가" data-i18n="inq.kind1">심리평가</option>
+                                    <option value="심리상담" data-i18n="inq.kind2">심리상담</option>
+                                    <option value="제품·협업" data-i18n="inq.kind3">제품 도입 · 협업</option>
+                                </select>
+                            </label>
+                            <label>
+                                <span data-i18n="inq.time">연락받기 편한 시간</span>
+                                <input type="text" name="time" maxlength="60" />
+                            </label>
+                        </div>
+                        <label>
+                            <span data-i18n="inq.msg">문의 내용 (한두 줄)</span>
+                            <textarea name="message" rows="3" maxlength="500"></textarea>
+                        </label>
+                        <label class="inquiry-hp" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+                        <label class="inquiry-agree">
+                            <input type="checkbox" name="agree" required />
+                            <span><span data-i18n="inq.agree">연락을 위한 개인정보(이름·연락처·문의 내용) 수집·이용에 동의합니다.</span> <a href="privacy.html" data-i18n="inq.privacy">개인정보처리방침</a></span>
+                        </label>
+                        <button type="submit" class="btn primary" data-i18n="inq.send">문의 보내기</button>
+                        <p class="inquiry-status" role="status" aria-live="polite"></p>
+                        <p class="inquiry-crisis"><span data-i18n="inq.crisis">지금 많이 위험하다고 느껴진다면 기다리지 말고 전화해 주세요.</span>
+                            <a href="tel:109">109</a> · <a href="tel:1577-0199">1577-0199</a> · <a href="tel:1388">1388</a> · <a href="tel:119">119</a> · <a href="tel:112">112</a></p>
+                    </form>
                 </div>
 
                 <div class="qr-box">
@@ -164,8 +207,8 @@
     </button>
 
     <!-- JS Scripts -->
-    <script src="i18n.js?v=20261210f"></script>
-    <script src="script.js?v=20261210f"></script>
+    <script src="i18n.js?v=20261211a"></script>
+    <script src="script.js?v=20261211a"></script>
 </body>
 
 </html>

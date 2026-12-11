@@ -264,3 +264,40 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
 });
+
+/* ----- 초기상담 문의 양식 -----
+   받는 곳: 구글 Apps Script 웹 앱 주소(apps-script/Code.gs를 배포해 받은 주소)를 아래에 넣는다.
+   비어 있으면 보내지 않고 전화·오픈톡을 안내한다. */
+const INQUIRY_ENDPOINT = '';
+(function () {
+    const form = document.getElementById('inquiry-form');
+    if (!form) return;
+    const status = form.querySelector('.inquiry-status');
+    const btn = form.querySelector('button[type="submit"]');
+    const MSG = {
+        ko: { ok: '문의가 접수되었습니다. 영업일 하루 안에 연락드리겠습니다.', fail: '보내지 못했습니다. 전화(010-2931-0939)나 카카오 오픈톡으로 연락해 주세요.', off: '온라인 접수를 준비하고 있습니다. 전화(010-2931-0939)나 카카오 오픈톡으로 연락해 주세요.' },
+        en: { ok: 'Your enquiry has been received. We will contact you within one business day.', fail: 'Could not send. Please call +82-10-2931-0939 or use Kakao OpenTalk.', off: 'Online enquiries are being set up. Please call +82-10-2931-0939 or use Kakao OpenTalk.' }
+    };
+    const say = (key, isError) => {
+        status.textContent = (MSG[document.documentElement.lang] || MSG.ko)[key];
+        status.classList.toggle('is-error', !!isError);
+    };
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        if (!form.reportValidity()) return;
+        const data = new FormData(form);
+        if (data.get('website')) return; // 사람 눈에 안 보이는 칸이 채워졌으면 자동 프로그램
+        if (!INQUIRY_ENDPOINT) return say('off', true);
+        btn.disabled = true;
+        try {
+            // Apps Script는 다른 사이트의 응답 읽기를 막으므로(no-cors) 전송 성공 여부만 안다
+            await fetch(INQUIRY_ENDPOINT, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(data) });
+            form.reset();
+            say('ok');
+        } catch (err) {
+            say('fail', true);
+        } finally {
+            btn.disabled = false;
+        }
+    });
+})();

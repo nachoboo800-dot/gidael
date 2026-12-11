@@ -10,18 +10,19 @@
   --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
   --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
-  /* 브랜드: 기존 사이트의 초록 #3b5a45, #2c4535와 베이지 바탕을 그대로 쓰고, 글자색만 대비 기준에 맞춰 조정 */
-  --color-paper: #fcfbf9; --color-paper-2: #f6f3ee; --color-paper-3: #e8dfd3;
-  --color-ink: #26302a; --color-ink-2: #4f5952; --color-muted: #6f5c48;
-  --color-rule: #e5e0d8;
-  --color-accent: #3b5a45; --color-accent-dark: #2c4535; --color-accent-ink: #fcfbf9; --color-focus: #3b5a45;
-  /* 포인트 색은 상담 문의 버튼과 전화번호에만 쓴다. 제목, 배경, 장식, 아이콘에는 쓰지 않는다 */
-  --color-point: #b8385a; --color-point-dark: #9c2c4b; --color-point-ink: #fcfbf9;
-  --color-on-accent-2: #d1bfae; --color-rule-on-accent: #4d6656;
-  --color-scrim: rgb(38 48 42 / 0.55); --color-shadow: rgb(38 48 42 / 0.1);
-  --font-display: "GmarketSans", "Noto Sans KR", ui-sans-serif, sans-serif; --font-body: "Noto Sans KR", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-body);
+  /* 브랜드: CALM/KIT 팔레트 — Sage #6B7F6E, Moss #A7B8A7, Mist #D9E1D9, Ivory #F4EFE8, Sand #C9BDAF.
+     글자·버튼에 쓰는 초록은 Sage를 한 단계 어둡게(#55685A) 써서 흰 글자·아이보리 바탕 모두 대비 4.5:1 이상 */
+  --color-paper: #fbf9f5; --color-paper-2: #f4efe8; --color-paper-3: #d9e1d9;
+  --color-ink: #26302a; --color-ink-2: #4f5952; --color-muted: #6b5f52;
+  --color-rule: #e4ddd3;
+  --color-sage: #6b7f6e; --color-moss: #a7b8a7; --color-sand: #c9bdaf;
+  --color-accent: #55685a; --color-accent-dark: #45574a; --color-accent-ink: #fbf9f5; --color-focus: #55685a;
+  --color-point: var(--color-accent); --color-point-dark: var(--color-accent-dark); --color-point-ink: var(--color-accent-ink);
+  --color-on-accent-2: #e6ebe4; --color-rule-on-accent: #6b7f6e;
+  --color-scrim: rgb(38 48 42 / 0.55); --color-shadow: rgb(85 104 90 / 0.12);
+  --font-display: "GmarketSans", "Noto Sans KR", ui-sans-serif, sans-serif; --font-body: "Inter", "Noto Sans KR", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-body);
   --display-weight: 500;
-  --radius-card: 16px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: 0 8px 24px var(--color-shadow);
+  --radius-card: 20px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: 0 10px 30px var(--color-shadow);
   --tracking-display: -0.02em;
   --nav-height: 64px;
 }
