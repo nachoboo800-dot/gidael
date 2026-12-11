@@ -17,7 +17,7 @@
     <script>(function(m){var t=m[location.hash];if(t)location.replace(t)})({'#services':'services.html','#about':'about.html','#contact':'contact.html'});</script>
 
     <!-- CSS -->
-    <link rel="stylesheet" href="styles.css?v=20261211b">
+    <link rel="stylesheet" href="styles.css?v=20261211c">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -135,19 +135,78 @@
                     </article>
 
                     <article class="product-card">
-                        <p class="product-en" data-i18n="home.p3Eyebrow">Clinical practice · Gangneung</p>
-                        <h3 data-i18n="home.p3Title">심리평가 · 마음 돌봄 서비스</h3>
-                        <p data-i18n="home.p3Desc">강릉에서 직접 운영하는 임상 현장입니다. 소아청소년·성인 심리평가, 근거 기반 심리치료, 부모교육을 진행하며, 모든 제품을 이 현장에서 먼저 씁니다.</p>
+                        <p class="product-en" data-i18n="home.p3Eyebrow">Clinical Validation Lab · Gangneung</p>
+                        <h3 data-i18n="home.p3Title">임상 검증 랩 (자체 테스트베드)</h3>
+                        <p data-i18n="home.p3Desc">제품을 가장 먼저 쓰고 검증하는 자체 임상 현장입니다. 강릉에서 소아청소년·성인 심리평가, 근거 기반 심리치료, 부모교육을 직접 운영하며, 이 현장에서 검증한 기능만 제품에 넣습니다.</p>
                         <div class="tags">
                             <span class="tag" data-i18n="home.p3Tag1">심리평가</span>
                             <span class="tag" data-i18n="home.p3Tag2">심리치료</span>
                             <span class="tag" data-i18n="home.p3Tag3">부모교육</span>
                         </div>
-                        <a href="services.html#programs" class="product-more" data-i18n="home.p3More">임상 서비스 보기</a>
+                        <a href="services.html#programs" class="product-more" data-i18n="home.p3More">검증 랩 · 임상 서비스 보기</a>
                     </article>
                 </div>
 
                 <p class="product-note" data-i18n="home.productNote">채점·보고서 파이프라인은 현재 강원 지역 정신건강의학과 병원 1곳(비공개)과 자체 센터(강릉)의 실제 평가 업무에서 사용하고 있습니다. 기관 도입용 파일럿을 함께할 센터·병원·학교상담 기관을 찾습니다.</p>
+            </div>
+        </section>
+
+        <!-- ========== PRODUCT PREVIEW (프로토타입 미리보기 · 가상 데이터) ========== -->
+        <section id="preview" class="preview">
+            <div class="container">
+                <div class="section-header fade-in-up">
+                    <div>
+                        <span class="ai-badge" data-i18n="pv.badge">Prototype preview</span>
+                        <h2 class="title" data-i18n="pv.title">제품 미리보기</h2>
+                    </div>
+                    <p class="desc lead" data-i18n="pv.desc">직접 눌러 볼 수 있는 프로토타입 미리보기입니다. 화면의 데이터는 모두 가상의 예시이며, 실제 제품 화면과 다를 수 있습니다.</p>
+                </div>
+
+                <div class="pv-frame">
+                    <div class="pv-tabs" role="tablist" aria-label="Product preview">
+                        <button type="button" class="tab-btn active" role="tab" id="pv-tab-1" aria-selected="true" aria-controls="pv-panel-1" data-i18n="pv.tab1">채점 · 보고서 자동화</button>
+                        <button type="button" class="tab-btn" role="tab" id="pv-tab-2" aria-selected="false" aria-controls="pv-panel-2" tabindex="-1" data-i18n="pv.tab2">실행력 코칭 체험</button>
+                    </div>
+
+                    <div class="pv-panel" role="tabpanel" id="pv-panel-1" aria-labelledby="pv-tab-1">
+                        <div class="pv-cols">
+                            <div class="pv-card">
+                                <h3 data-i18n="pv.s1">① 예시 답안 (가상 데이터)</h3>
+                                <ul class="pv-raw" id="pv-raw"></ul>
+                                <button type="button" class="btn primary" id="pv-run" data-i18n="pv.run">채점 실행</button>
+                            </div>
+                            <div class="pv-card" id="pv-result" hidden>
+                                <h3 data-i18n="pv.s2">② 채점 결과 · 표준점수(예시)</h3>
+                                <div id="pv-bars"></div>
+                                <h3><span data-i18n="pv.s3">③ 해석 초안</span> <span class="tag" data-i18n="pv.draftTag">AI 초안 · 임상가 검수 전</span></h3>
+                                <p id="pv-draft" aria-live="polite"></p>
+                                <label class="pv-check"><input type="checkbox" id="pv-review" /> <span data-i18n="pv.review">임상가가 내용을 검수했습니다</span></label>
+                                <button type="button" class="btn secondary" id="pv-make" disabled data-i18n="pv.make">보고서 초안 만들기</button>
+                                <div class="pv-report" id="pv-report" hidden aria-live="polite"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pv-panel" role="tabpanel" id="pv-panel-2" aria-labelledby="pv-tab-2" hidden>
+                        <div class="pv-cols">
+                            <form class="pv-card" id="pv-coach">
+                                <label><span data-i18n="pv.c1">미루고 있는 일</span>
+                                    <input type="text" id="pv-task" maxlength="60" /></label>
+                                <label><span data-i18n="pv.c2">가장 걸리는 것</span>
+                                    <select id="pv-block">
+                                        <option value="start" data-i18n="pv.o1">시작이 막막하다</option>
+                                        <option value="time" data-i18n="pv.o2">시간이 없다</option>
+                                        <option value="perfect" data-i18n="pv.o3">완벽하게 하려 한다</option>
+                                    </select></label>
+                                <button type="submit" class="btn primary" data-i18n="pv.plan">오늘 할 한 가지 정하기</button>
+                                <p class="pv-small" data-i18n="pv.rule">규칙 기반 예시입니다. 실제 제품의 AI 응답이 아닙니다.</p>
+                            </form>
+                            <div class="pv-card" id="pv-plan" hidden aria-live="polite"></div>
+                        </div>
+                    </div>
+
+                    <p class="pv-small pv-foot" data-i18n="pv.foot">Prototype preview · 예시 데이터 · 입력한 내용은 어디에도 저장되거나 전송되지 않습니다.</p>
+                </div>
             </div>
         </section>
 
@@ -296,6 +355,7 @@
                     <h2 class="footer-logo" data-i18n="footer.logo">기댈언덕 상담센터 &amp; 부설 AI 연구센터</h2>
                     <p class="footer-slogan" data-i18n="footer.slogan">THIS IS ME! · 괜찮아, 내 모습 그대로 편안해지길</p>
                     <p class="footer-meta" data-i18n="footer.biz">대표: 조준성 · 사업자등록번호: 167-01-04247</p>
+                    <p class="footer-meta" data-i18n-html="footer.alt">Gidael Counseling Center &amp; AI Research Institute · Founder: Junseong Cho · <a href="https://www.linkedin.com/in/js-cho-304182444" target="_blank" rel="noopener">LinkedIn</a></p>
                 </div>
                 <div class="footer-contact">
                     <p data-i18n="footer.address">강원특별자치도 강릉시 죽헌길85번길 14, 206호</p>
@@ -319,8 +379,8 @@
     </button>
 
     <!-- JS Scripts -->
-    <script src="i18n.js?v=20261211b"></script>
-    <script src="script.js?v=20261211b"></script>
+    <script src="i18n.js?v=20261211c"></script>
+    <script src="script.js?v=20261211c"></script>
 </body>
 
 </html>

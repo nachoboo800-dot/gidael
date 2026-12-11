@@ -301,3 +301,78 @@ const INQUIRY_ENDPOINT = '';
         }
     });
 })();
+
+/* ----- 제품 미리보기 (프로토타입 · 가상 데이터, 아무것도 저장·전송하지 않음) ----- */
+(function () {
+    const root = document.getElementById('preview');
+    if (!root) return;
+    const $ = (id) => document.getElementById(id);
+    const en = () => document.documentElement.lang === 'en';
+    // 가상의 예시 척도와 점수. 실제 검사·규준이 아니다.
+    const SCALES = [
+        { ko: '주의 집중', en: 'Attention', raw: 14, t: 68 },
+        { ko: '정서 조절', en: 'Emotion regulation', raw: 9, t: 55 },
+        { ko: '실행 기능', en: 'Executive function', raw: 17, t: 72 }
+    ];
+    const CUT = 65;
+    let ran = false, plan = null;
+
+    function drawRaw() {
+        $('pv-raw').innerHTML = SCALES.map(s => `<li><span>${en() ? s.en : s.ko}</span><span>${en() ? 'raw' : '원점수'} ${s.raw}</span></li>`).join('');
+    }
+    function drawResult() {
+        if (!ran) return;
+        $('pv-bars').innerHTML = SCALES.map(s => `<div class="pv-bar${s.t >= CUT ? ' is-high' : ''}"><span>${en() ? s.en : s.ko}</span><i><b data-w="${s.t}"></b></i><span>T ${s.t}</span></div>`).join('');
+        requestAnimationFrame(() => $('pv-bars').querySelectorAll('b').forEach(b => { b.style.width = b.dataset.w + '%'; }));
+        const high = SCALES.filter(s => s.t >= CUT).map(s => en() ? s.en.toLowerCase() : s.ko);
+        $('pv-draft').textContent = en()
+            ? `Scores for ${high.join(' and ')} are above the sample cut-off (T ${CUT}). The draft suggests checking everyday difficulties in these areas at interview. Diagnosis and sign-off remain with the clinician.`
+            : `${high.join(', ')} 점수가 예시 기준(T ${CUT})보다 높습니다. 초안은 이 영역의 일상 어려움을 면담에서 확인해 볼 것을 제안합니다. 진단과 서명은 임상가가 합니다.`;
+        if (!$('pv-report').hidden) drawReport();
+    }
+    function drawReport() {
+        $('pv-report').hidden = false;
+        $('pv-report').innerHTML = en()
+            ? '<strong>Report draft (sample)</strong>Scores, interpretation draft and the reviewer record are assembled into one document. Signed by: clinician.'
+            : '<strong>보고서 초안 (예시)</strong>점수표, 해석 초안, 검수 기록이 한 문서로 묶였습니다. 서명: 임상가.';
+    }
+    $('pv-run').addEventListener('click', () => { ran = true; $('pv-result').hidden = false; drawResult(); });
+    $('pv-review').addEventListener('change', (e) => { $('pv-make').disabled = !e.target.checked; if (!e.target.checked) $('pv-report').hidden = true; });
+    $('pv-make').addEventListener('click', drawReport);
+
+    const TIPS = {
+        start: { ko: ['자료만 펴 놓기', '첫 문장 한 줄만 쓰기', '5분 타이머 맞추기'], en: ['Just open the materials', 'Write only the first line', 'Set a 5-minute timer'] },
+        time: { ko: ['오늘 비는 10분 한 칸 고르기', '그 칸에 할 가장 작은 조각 정하기', '끝나면 다음 칸 예약하기'], en: ['Pick one free 10-minute slot today', 'Choose the smallest piece for that slot', 'Book the next slot when done'] },
+        perfect: { ko: ['"초안이면 충분"이라고 적어 두기', '고치지 않고 끝까지 한 번 가기', '고칠 곳 3개만 표시하기'], en: ['Note down "a rough draft is enough"', 'Go through once without editing', 'Mark only three things to fix'] }
+    };
+    function drawPlan() {
+        if (!plan) return;
+        const box = $('pv-plan'); box.hidden = false; box.textContent = '';
+        const one = document.createElement('div'); one.className = 'pv-one';
+        const st = document.createElement('strong'); st.textContent = en() ? 'One thing for today' : '오늘 할 한 가지';
+        one.append(st, document.createTextNode(en() ? `The first 5 minutes of “${plan.task}”` : `「${plan.task}」의 첫 5분`)); // 입력값은 글자로만 넣는다
+        const ol = document.createElement('ol');
+        TIPS[plan.block][en() ? 'en' : 'ko'].forEach(t => { const li = document.createElement('li'); li.textContent = t; ol.append(li); });
+        const p = document.createElement('p'); p.className = 'pv-small';
+        p.textContent = en() ? 'In the product, this record carries over to the next session.' : '제품에서는 이 기록이 다음 회기·다음 학습으로 이어집니다.';
+        box.append(one, ol, p);
+    }
+    $('pv-coach').addEventListener('submit', (e) => {
+        e.preventDefault();
+        plan = { task: $('pv-task').value.trim() || (en() ? 'the report I keep postponing' : '미뤄 둔 보고서'), block: $('pv-block').value };
+        drawPlan();
+    });
+
+    const tabs = [...root.querySelectorAll('[role="tab"]')];
+    function pick(tab, focus) {
+        tabs.forEach(t => { const on = t === tab; t.classList.toggle('active', on); t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; $(t.getAttribute('aria-controls')).hidden = !on; });
+        if (focus) tab.focus();
+    }
+    tabs.forEach((t, i) => {
+        t.addEventListener('click', () => pick(t));
+        t.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') pick(tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length], true); });
+    });
+    // 언어를 바꾸면 미리보기 안의 글도 다시 그린다
+    new MutationObserver(() => { drawRaw(); drawResult(); drawPlan(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    drawRaw();
+})();
