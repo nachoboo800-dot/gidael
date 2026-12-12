@@ -14,7 +14,7 @@
     <script>document.documentElement.classList.add('js');</script>
 
     <!-- CSS -->
-    <link rel="stylesheet" href="styles.css?v=20261211d">
+    <link rel="stylesheet" href="styles.css?v=20261212a">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -135,6 +135,17 @@
                 </div>
 
                 <p class="product-note" data-i18n="sp.note">기관 도입, 공동 연구, 파일럿 협업은 admin@gidael.co.kr로 문의해 주세요. 소개 자료와 시연을 제공합니다.</p>
+                <div class="pipeline">
+                    <h3 class="pipeline-title" data-i18n="pl.title">처리 과정 · AI Pipeline</h3>
+                    <ol class="pipeline-steps">
+                        <li><b>Document OCR &amp; Structuring</b><span data-i18n="pl.s1">종이 답안·기록지를 읽어 문항 단위 자료로 정리</span></li>
+                        <li><b>De-identification</b><span data-i18n="pl.s2">이름·연락처 등 식별 정보를 분리한 뒤 처리</span></li>
+                        <li><b>Normative Scoring Engine</b><span data-i18n="pl.s3">규준에 따른 규칙 기반 채점 (판 번호 관리)</span></li>
+                        <li><b>LLM Clinical Draft</b><span data-i18n="pl.s4">근거 지표를 붙인 해석·보고서 초안</span></li>
+                        <li><b>Clinician-in-the-Loop Sign-off</b><span data-i18n="pl.s5">임상가가 검수·수정하고 서명</span></li>
+                    </ol>
+                    <p class="pipeline-note" data-i18n="pl.note">AI는 진단이나 처방을 단독으로 하지 않습니다. AI가 만드는 것은 초안이며, 최종 판단과 서명은 면허를 가진 임상가가 합니다.</p>
+                </div>
             </div>
         </section>
 
@@ -149,7 +160,7 @@
                     <p class="desc lead" data-i18n-html="sp.planDesc">기관 규모와 필요한 기능에 따라 세 가지로 시작합니다. 금액은 검사 종류·계정 수에 따라 달라지므로 견적으로 안내합니다.</p>
                 </div>
 
-                <div class="table-wrap">
+                <div class="table-wrap" id="pricing">
                     <table class="plan-table">
                         <thead>
                             <tr>
@@ -231,6 +242,8 @@
                     <p class="desc lead" data-i18n-html="svc.desc">강릉에서 진행하는 심리평가·심리치료·부모교육입니다. 제품이 처음 시험되는 현장이며, 아이와 어른의 마음을 직접 만납니다.<br><span class="hero-en">In-person assessment, therapy and parenting programs in Gangneung — the first place every product has to work.</span></p>
                 </div>
 
+                <details class="programs-more">
+                <summary data-i18n="svc.moreToggle">임상 테스트베드 세부 프로그램 보기</summary>
                 <!-- Services filter tabs -->
                 <div class="service-filter" role="group" aria-label="프로그램 분류">
                     <button type="button" class="filter-btn active" aria-pressed="true" data-filter="all" data-i18n="svc.fAll">전체</button>
@@ -389,6 +402,7 @@
                         </div>
                     </div>
                 </div>
+                </details>
             </div>
         </section>
     </main>
@@ -733,8 +747,8 @@
     </button>
 
     <!-- JS Scripts -->
-    <script src="i18n.js?v=20261211d"></script>
-    <script src="script.js?v=20261211d"></script>
+    <script src="i18n.js?v=20261212a"></script>
+    <script src="script.js?v=20261212a"></script>
 </body>
 
 </html>

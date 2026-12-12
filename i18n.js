@@ -184,6 +184,29 @@
             'svc.fParent': '부모교육',
             'svc.fGrowth': '인격성장',
             'svc.more': '자세히 보기',
+            "pl.title": "처리 과정 · AI Pipeline",
+            "pl.s1": "종이 답안·기록지를 읽어 문항 단위 자료로 정리",
+            "pl.s2": "이름·연락처 등 식별 정보를 분리한 뒤 처리",
+            "pl.s3": "규준에 따른 규칙 기반 채점 (판 번호 관리)",
+            "pl.s4": "근거 지표를 붙인 해석·보고서 초안",
+            "pl.s5": "임상가가 검수·수정하고 서명",
+            "pl.note": "AI는 진단이나 처방을 단독으로 하지 않습니다. AI가 만드는 것은 초안이며, 최종 판단과 서명은 면허를 가진 임상가가 합니다.",
+            "hp.title": "도입 형태와 로드맵",
+            "hp.desc": "기관 단위로 도입하는 B2B 소프트웨어입니다. 요금은 예정안이며 온라인 결제는 없습니다. 도입은 문의로 시작합니다.",
+            "hp.c1t": "기관 파일럿",
+            "hp.c1d": "기관 1곳에서 1~3개월 동안 자체 사례 1~2개 배터리로 검증하고 결과를 보고합니다.",
+            "hp.c1s": "모집 중 · 요금 별도 협의",
+            "hp.c2t": "센터·병원 SaaS 구독",
+            "hp.c2d": "개인 임상가는 월 구독, 병원·상담센터·학교는 기관 라이선스로 씁니다. 계정·권한 관리와 도입 교육을 포함합니다.",
+            "hp.c2s": "Planned pricing · 견적 안내",
+            "hp.c3t": "3단계 로드맵",
+            "hp.c3p1": "<b>Phase 1</b> 심리평가 자동화 · 운영 중",
+            "hp.c3p2": "<b>Phase 2</b> AI 치료·학습 전략 엔진 · 검증 중",
+            "hp.c3p3": "<b>Phase 3</b> 기관용 통합 SaaS 플랫폼 · 계획",
+            "hp.c3s": "계획이며 검증 결과에 따라 바뀔 수 있습니다",
+            "hp.btn1": "도입 형태·요금 예정안 보기",
+            "hp.btn2": "로드맵 자세히 보기",
+            "svc.moreToggle": "임상 테스트베드 세부 프로그램 보기",
 
             'svc.aiModalTitle': '임상심리사 AI 워크플로 플랫폼',
             'svc.aiModalSub': '답안 인식에서 서명된 보고서까지, 한 기록에서',
@@ -511,6 +534,29 @@
             'svc.fParent': 'Parenting',
             'svc.fGrowth': 'Growth',
             'svc.more': 'Learn more',
+            "pl.title": "AI pipeline",
+            "pl.s1": "Reads paper answer sheets and records into item-level structured data",
+            "pl.s2": "Separates names, contacts and other identifiers before processing",
+            "pl.s3": "Rule-based scoring against published norms, with norm versioning",
+            "pl.s4": "Draft interpretation and report with the supporting indices attached",
+            "pl.s5": "A clinician reviews, edits and signs",
+            "pl.note": "AI does not diagnose or prescribe on its own. What the AI produces is a draft; the final judgment and signature belong to a licensed clinician.",
+            "hp.title": "Adoption & roadmap",
+            "hp.desc": "B2B software adopted by institutions. Pricing is planned, there is no online checkout, and adoption starts with an inquiry.",
+            "hp.c1t": "Institutional pilot",
+            "hp.c1d": "One institution, 1–3 months: validation on one or two of its own test batteries, with a results report.",
+            "hp.c1s": "Recruiting · terms by agreement",
+            "hp.c2t": "SaaS subscription for centers & hospitals",
+            "hp.c2d": "Monthly subscription for solo clinicians; institutional license for hospitals, counseling centers and schools, including account and permission management and onboarding.",
+            "hp.c2s": "Planned pricing · by quote",
+            "hp.c3t": "Three-phase roadmap",
+            "hp.c3p1": "<b>Phase 1</b> Assessment automation · in use",
+            "hp.c3p2": "<b>Phase 2</b> AI therapy & learning strategy engine · in validation",
+            "hp.c3p3": "<b>Phase 3</b> Integrated SaaS platform for institutions · planned",
+            "hp.c3s": "A plan; it may change with validation results",
+            "hp.btn1": "See adoption & planned pricing",
+            "hp.btn2": "See the full roadmap",
+            "svc.moreToggle": "View clinical testbed programs",
 
             'svc.aiModalTitle': 'AI workflow platform for clinical psychologists',
             'svc.aiModalSub': 'From answer sheet to signed report, in one record',
@@ -697,7 +743,8 @@
             const saved = localStorage.getItem(STORAGE_KEY);
             if (saved === 'en' || saved === 'ko') return saved;
         } catch (_) {}
-        return 'ko';
+        // 고른 적이 없으면 브라우저 언어를 따름: 한국어가 아니면 영어
+        return /^ko\b/i.test(navigator.language || 'ko') ? 'ko' : 'en';
     }
 
     function applyLang(lang) {
