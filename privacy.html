@@ -82,7 +82,7 @@
             <div class="container legal-container">
                 <div data-lang-block="ko">
                     <h1 class="title">개인정보처리방침</h1>
-                    <p class="legal-meta">시행일 2026년 12월 10일 · 기댈언덕 상담센터 &amp; 부설 AI 연구센터</p>
+                    <p class="legal-meta">시행일 2026년 12월 22일(최초 시행 2026년 12월 10일) · 기댈언덕 상담센터 &amp; 부설 AI 연구센터</p>
 
                     <p class="legal-lead">기댈언덕 상담센터 &amp; 부설 AI 연구센터(이하 “회사”)는 「개인정보 보호법」 등 관련 법령을 준수하며, 임상심리사 AI 워크플로 플랫폼과 실행력·학습 프로그램(이하 “서비스”)을 제공하면서 처리하는 개인정보를 다음과 같이 안내합니다.</p>
 
@@ -109,6 +109,7 @@
                         <li>세금계산서 및 거래 증빙: 「국세기본법」 등 법정 보관 기간</li>
                         <li>홈페이지 상담 문의: 문의 처리를 마친 날부터 6개월 뒤 파기합니다. 상담·평가로 이어진 경우에는 해당 서비스의 동의서에 따릅니다.</li>
                         <li>위탁받은 평가 데이터: 기관과 정한 기간. 별도 정함이 없으면 계약 종료 후 30일 이내에 반환하고 파기합니다.</li>
+                        <li>서비스 접속 기록: 「통신비밀보호법」에 따라 3개월</li>
                     </ul>
 
                     <h2>4. 개인정보의 제3자 제공</h2>
@@ -122,13 +123,28 @@
                                 <tr><th scope="col">수탁자</th><th scope="col">위탁 업무</th></tr>
                             </thead>
                             <tbody>
-                                <tr><td>Amazon Web Services, Inc.</td><td>제품 클라우드 인프라 운영 및 데이터 보관</td></tr>
+                                <tr><td>Amazon Web Services, Inc.</td><td>제품 클라우드 인프라 운영, 데이터 보관, LLM(Amazon Bedrock)을 이용한 해석·보고서 초안 생성</td></tr>
                                 <tr><td>Zoho Corporation</td><td>회사 공식 메일(admin@gidael.co.kr) 운영</td></tr>
                                 <tr><td>GitHub, Inc.</td><td>웹사이트 호스팅</td></tr>
+                                <tr><td>Google LLC</td><td>홈페이지 상담 문의 접수·보관(Google 스프레드시트)</td></tr>
                             </tbody>
                         </table>
                     </div>
-                    <p>국외 이전이 필요한 경우 이전받는 자, 이전 항목·목적·방법, 보유 기간을 사전에 고지하고 필요한 절차를 거칩니다.</p>
+                    <p>위 수탁자 중 일부는 국외에 있어, 서비스 제공에 필요한 범위에서 개인정보가 국외로 이전됩니다(「개인정보 보호법」 제28조의8).</p>
+                    <div class="table-wrap">
+                        <table class="legal-table">
+                            <thead>
+                                <tr><th scope="col">이전받는 자(국가)</th><th scope="col">이전 항목</th><th scope="col">이전 시기·방법</th><th scope="col">보유·이용 기간</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Amazon Web Services, Inc.(미국)</td><td>기관이 입력한 평가 데이터, 계정 정보</td><td>서비스 이용 시 네트워크로 전송(LLM 초안 생성은 미국 리전의 Amazon Bedrock 이용)</td><td>위탁 계약 종료 시까지(이 방침 3항의 기간)</td></tr>
+                                <tr><td>Google LLC(미국)</td><td>홈페이지 상담 문의 내용</td><td>문의 접수 시 네트워크로 전송</td><td>문의 처리를 마친 날부터 6개월</td></tr>
+                                <tr><td>Zoho Corporation(미국)</td><td>회사 메일로 주고받은 내용</td><td>메일 송수신 시 네트워크로 전송</td><td>메일 보관 목적 달성 시까지</td></tr>
+                                <tr><td>GitHub, Inc.(미국)</td><td>웹사이트 접속 기록(IP 등)</td><td>웹사이트 접속 시</td><td>GitHub의 보관 정책에 따름</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>국외 이전을 원하지 않으시면 홈페이지 문의 대신 전화(010-2931-0939)로 연락하실 수 있습니다. 다만 제품 이용에 필요한 이전을 거부하시면 해당 서비스 제공이 어려울 수 있습니다.</p>
 
                     <h2>6. 정보주체의 권리와 행사 방법</h2>
                     <p>정보주체는 언제든지 자신의 개인정보에 대한 열람, 정정·삭제, 처리 정지, 동의 철회를 요구할 수 있습니다. 위탁받은 평가 데이터에 대한 요구는 해당 기관을 통해 접수하며, 회사는 기관의 요청에 따라 지체 없이 조치합니다. 요구는 아래 개인정보 보호책임자에게 이메일로 하실 수 있고, 회사는 10일 이내에 답변합니다.</p>
@@ -178,12 +194,12 @@
                     <h2>13. 방침의 변경과 고지</h2>
                     <p>이 방침을 변경하는 경우 시행 7일 전부터 웹사이트에 공지합니다. 이용자에게 불리한 중요한 변경은 30일 전에 알립니다.</p>
 
-                    <p class="legal-meta legal-foot">공고일 2026년 12월 10일 · 시행일 2026년 12월 10일</p>
+                    <p class="legal-meta legal-foot">최초 시행 2026년 12월 10일 · 개정 공고 2026년 12월 15일 · 개정 시행 2026년 12월 22일</p>
                 </div>
 
                 <div data-lang-block="en" lang="en">
                     <h1 class="title">Privacy Policy</h1>
-                    <p class="legal-meta">Effective 10 December 2026 · Gidael Counseling Center &amp; AI Research Institute</p>
+                    <p class="legal-meta">Effective 22 December 2026 (first effective 10 December 2026) · Gidael Counseling Center &amp; AI Research Institute</p>
 
                     <p class="legal-lead">Gidael Counseling Center &amp; AI Research Institute (“the Company”) processes personal data in accordance with the Korean Personal Information Protection Act and related laws. This policy explains how personal data is handled when you use our clinical-psychology AI workflow platform and our execution and learning program (“the Service”).</p>
 
@@ -199,6 +215,7 @@
                         <li><strong>Institutional contacts</strong>: name, organisation and role, work email, telephone number</li>
                         <li><strong>Service accounts</strong>: user ID, password (stored encrypted), access logs including time and IP address</li>
                         <li><strong>Assessment data entered by an institution</strong>: the client’s or student’s name, date of birth, test responses, scores and reports. This data is processed on the institution’s instruction; the institution is the data controller.</li>
+                        <li><strong>Website inquiries</strong>: name, contact details, inquiry type, preferred contact time and message. Collected with your consent and used only to reply. Submissions are stored in Google LLC’s cloud (Google Sheets).</li>
                         <li><strong>Automatically collected</strong>: access logs, browser type, interface language setting (stored in the browser)</li>
                     </ul>
 
@@ -207,7 +224,9 @@
                         <li>Account data: until the service agreement ends</li>
                         <li>Contract and payment records: five years, as required by the Korean Act on Consumer Protection in Electronic Commerce</li>
                         <li>Tax invoices and transaction evidence: the statutory period under Korean tax law</li>
+                        <li>Website inquiries: deleted six months after the inquiry is handled; if it leads to counselling or assessment, the consent for that service applies</li>
                         <li>Assessment data processed on instruction: the period agreed with the institution, or if none, returned and deleted within 30 days after the agreement ends</li>
+                        <li>Service access logs: three months, under the Protection of Communications Secrets Act</li>
                     </ul>
 
                     <h2>4. Disclosure to third parties</h2>
@@ -221,13 +240,28 @@
                                 <tr><th scope="col">Processor</th><th scope="col">Task</th></tr>
                             </thead>
                             <tbody>
-                                <tr><td>Amazon Web Services, Inc.</td><td>Cloud infrastructure and data storage for the product</td></tr>
+                                <tr><td>Amazon Web Services, Inc.</td><td>Cloud infrastructure, data storage, and interpretation and report drafts generated with an LLM (Amazon Bedrock)</td></tr>
                                 <tr><td>Zoho Corporation</td><td>Operation of our official mailbox (admin@gidael.co.kr)</td></tr>
                                 <tr><td>GitHub, Inc.</td><td>Website hosting</td></tr>
+                                <tr><td>Google LLC</td><td>Receiving and storing website inquiries (Google Sheets)</td></tr>
                             </tbody>
                         </table>
                     </div>
-                    <p>Where a transfer outside Korea is required, we notify the recipient, the data, purpose, method and retention period in advance and follow the required procedure.</p>
+                    <p>Some of these processors are located outside Korea, so personal data is transferred abroad to the extent needed to provide the Service (Article 28-8 of the Personal Information Protection Act).</p>
+                    <div class="table-wrap">
+                        <table class="legal-table">
+                            <thead>
+                                <tr><th scope="col">Recipient (country)</th><th scope="col">Data</th><th scope="col">When and how</th><th scope="col">Retention</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Amazon Web Services, Inc. (USA)</td><td>Assessment data entered by institutions, account data</td><td>Sent over the network when the Service is used (LLM drafting uses Amazon Bedrock in a US region)</td><td>Until the processing agreement ends (periods in section 3)</td></tr>
+                                <tr><td>Google LLC (USA)</td><td>Website inquiry content</td><td>Sent over the network when an inquiry is submitted</td><td>Six months after the inquiry is handled</td></tr>
+                                <tr><td>Zoho Corporation (USA)</td><td>Content of email exchanged with us</td><td>Sent over the network when email is sent or received</td><td>Until the purpose of keeping the email is met</td></tr>
+                                <tr><td>GitHub, Inc. (USA)</td><td>Website access logs (e.g. IP address)</td><td>When the website is visited</td><td>Per GitHub’s retention policy</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>If you do not want your data transferred abroad, you can contact us by phone (+82-10-2931-0939) instead of the website form. Refusing a transfer that the product needs may make that service unavailable.</p>
 
                     <h2>6. Your rights</h2>
                     <p>You may request access to, correction or deletion of, or restriction of the processing of your personal data, and may withdraw consent at any time. Requests concerning assessment data processed on an institution’s instruction are made through that institution, and we act without delay on the institution’s request. Requests may be sent to the contact below; we reply within ten days.</p>
@@ -277,7 +311,7 @@
                     <h2>13. Changes</h2>
                     <p>We publish changes on this website seven days before they take effect, and thirty days before a change that is disadvantageous to users.</p>
 
-                    <p class="legal-meta legal-foot">Announced 10 December 2026 · Effective 10 December 2026</p>
+                    <p class="legal-meta legal-foot">First effective 10 December 2026 · Revision announced 15 December 2026 · Revision effective 22 December 2026</p>
                 </div>
             </div>
         </section>
@@ -290,7 +324,6 @@
             <div class="footer-main">
                 <div class="footer-info">
                     <h2 class="footer-logo" data-i18n="footer.logo">기댈언덕 상담센터 &amp; 부설 AI 연구센터</h2>
-                    <p class="footer-slogan" data-i18n="footer.slogan">THIS IS ME! · 괜찮아, 내 모습 그대로 편안해지길</p>
                     <p class="footer-meta" data-i18n="footer.biz">대표: 조준성 · 사업자등록번호: 167-01-04247</p>
                     <p class="footer-meta" data-i18n-html="footer.alt">Gidael Counseling Center &amp; AI Research Institute · Founder: Junsung Cho · <a href="https://www.linkedin.com/in/js-cho-304182444" target="_blank" rel="noopener">LinkedIn</a></p>
                 </div>

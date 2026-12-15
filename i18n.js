@@ -8,27 +8,27 @@
     const PAGE_TITLES = {
         home: {
             ko: '기댈언덕 상담센터 & 부설 AI 연구센터 | 임상심리 AI 소프트웨어 · 멘탈헬스 SaaS',
-            en: 'Gidael AI Research Institute | Clinical mental-health AI software'
+            en: 'Gidael Counseling Center & AI Research Institute | Clinical mental-health AI software'
         },
         services: {
             ko: '제품 · 임상 서비스 | 기댈언덕 상담센터 & 부설 AI 연구센터',
-            en: 'Products & Clinical Services | Gidael AI Research Institute'
+            en: 'Products & Clinical Services | Gidael Counseling Center & AI Research Institute'
         },
         about: {
             ko: '회사 소개 · 리더십 | 기댈언덕 상담센터 & 부설 AI 연구센터',
-            en: 'Company & Leadership | Gidael AI Research Institute'
+            en: 'Company & Leadership | Gidael Counseling Center & AI Research Institute'
         },
         contact: {
             ko: '오시는 길 & 문의 | 기댈언덕 상담센터 & 부설 AI 연구센터',
-            en: 'Contact & Location | Gidael AI Research Institute'
+            en: 'Contact & Location | Gidael Counseling Center & AI Research Institute'
         },
         privacy: {
             ko: '개인정보처리방침 | 기댈언덕 상담센터 & 부설 AI 연구센터',
-            en: 'Privacy Policy | Gidael AI Research Institute'
+            en: 'Privacy Policy | Gidael Counseling Center & AI Research Institute'
         },
         terms: {
             ko: '이용약관 | 기댈언덕 상담센터 & 부설 AI 연구센터',
-            en: 'Terms of Service | Gidael AI Research Institute'
+            en: 'Terms of Service | Gidael Counseling Center & AI Research Institute'
         }
     };
 
@@ -44,7 +44,6 @@
 
             'footer.desc': '내 자신을 이해하고 그대로 수용하며 편안해질 수 있길.',
             'footer.logo': '기댈언덕 상담센터 & 부설 AI 연구센터',
-            'footer.slogan': 'THIS IS ME! · 괜찮아, 내 모습 그대로 편안해지길',
             'footer.biz': '대표: 조준성 · 사업자등록번호: 167-01-04247',
             'footer.address': '강원특별자치도 강릉시 죽헌길85번길 14, 206호',
             'footer.phone': '010-2931-0939',
@@ -71,7 +70,7 @@
             'home.p1Tag4': '임상가 검수',
             'home.p1More': '제품 자세히 보기',
             'home.p2Eyebrow': 'Therapy · Learning · Execution',
-            'home.p2Title': 'AI 치료·학습 전략과 실행력 프로그램',
+            'home.p2Title': 'AI 치료 보조·학습 전략과 실행력 프로그램',
             'home.p2Desc': '메타인지와 인지행동(ACT·CFT) 원리를 소프트웨어로 옮겼습니다. 불필요한 절차와 인지 부하를 덜어내 오늘 할 한 가지를 정하게 하고, 그 기록이 다음 회기와 다음 학습으로 이어지게 합니다.',
             'home.p2Tag1': '메타인지',
             'home.p2Tag2': '인지행동',
@@ -102,7 +101,7 @@
             'home.pr3': '개인정보는 최소로 다루고, 비식별화를 먼저 거칩니다. 필요한 사람만 봅니다.',
             'home.pr4': '실제 사례로 검증되지 않은 기능은 제품에 넣지 않습니다. 병원과 센터가 먼저 시험합니다.',
 
-            'home.aiBadge': 'Gidael AI Research Institute',
+            'home.aiBadge': 'Gidael Counseling Center & AI Research Institute',
             'home.aiTitle': '부설 AI 연구센터',
             'home.aiDesc': '임상심리 전문성과 AI를 결합해 실제로 쓰이는 멘탈헬스 소프트웨어를 연구·개발합니다. 연구 주제는 늘 현장의 병목에서 나옵니다.<br><span class="hero-en">Research topics come from clinical bottlenecks, not from technology looking for a use.</span>',
             'home.ai1Title': '임상 문서 AI',
@@ -138,14 +137,14 @@
             'sp.p1Status': '사용 중 · 강원 지역 정신건강의학과 병원 1곳(비공개)·자체 센터의 실제 평가 업무',
             'sp.p1More': '제품 상세 보기',
             'sp.p2Eyebrow': 'Therapy · Learning · Execution',
-            'sp.p2Title': 'AI 치료·학습 전략과 실행력 프로그램',
+            'sp.p2Title': 'AI 치료 보조·학습 전략과 실행력 프로그램',
             'sp.p2Desc': '메타인지와 인지행동(ACT·CFT) 원리를 일상·학습 코칭 소프트웨어로 옮겼습니다. 회기에서 합의한 과제를 하루 단위 행동으로 쪼개고, 스스로 기록하고 되돌아보게 하며, 그 기록을 다음 회기와 다음 학습으로 연결합니다.',
             'sp.p2Tag1': '오늘의 한 가지',
             'sp.p2Tag2': '메타인지 점검',
             'sp.p2Tag3': '학습 전략 카드',
             'sp.p2Tag4': '회기 연결',
             'sp.p2Tag5': '보호자 요약',
-            'sp.p2Status': '파일럿 · 자체 임상·학습 현장에서 시제품 검증 중',
+            'sp.p2Status': '검증 중 · 자체 임상·학습 현장에서 시제품 파일럿',
             'sp.p2More': '프로그램 상세 보기',
             'sp.p3Eyebrow': 'Clinical practice · Gangneung',
             'sp.p3Title': '심리평가 · 마음 돌봄',
@@ -200,8 +199,8 @@
             "hp.c2d": "개인 임상가는 월 구독, 병원·상담센터·학교는 기관 라이선스로 씁니다. 계정·권한 관리와 도입 교육을 포함합니다.",
             "hp.c2s": "Planned pricing · 견적 안내",
             "hp.c3t": "3단계 로드맵",
-            "hp.c3p1": "<b>Phase 1</b> 심리평가 자동화 · 운영 중",
-            "hp.c3p2": "<b>Phase 2</b> AI 치료·학습 전략 엔진 · 검증 중",
+            "hp.c3p1": "<b>Phase 1</b> 심리평가 자동화 · 사용 중",
+            "hp.c3p2": "<b>Phase 2</b> AI 치료 보조·학습 전략 엔진 · 검증 중",
             "hp.c3p3": "<b>Phase 3</b> 기관용 통합 SaaS 플랫폼 · 계획",
             "hp.c3s": "계획이며 검증 결과에 따라 바뀔 수 있습니다",
             "hp.btn1": "도입 형태·요금 예정안 보기",
@@ -228,7 +227,7 @@
             'svc.aiModalO3': '<strong>파일럿 협업</strong>: 자체 사례 1~2 배터리로 먼저 검증하고 결정합니다.',
             'svc.aiModalNote': '현재 강원 지역 정신건강의학과 병원 1곳(비공개)과 자체 센터의 실제 평가 업무에서 사용 중입니다. 도입·시연 문의 admin@gidael.co.kr',
 
-            'svc.thModalTitle': 'AI 치료·학습 전략 · 실행력 프로그램',
+            'svc.thModalTitle': 'AI 치료 보조·학습 전략 · 실행력 프로그램',
             'svc.thModalSub': '메타인지·인지행동 기반, 절차를 덜어낸 일상·학습 코칭 소프트웨어',
             'svc.thModalTag': 'Therapy · Learning · Execution · Gidael AI Research',
             'svc.thModalH0': '출발점',
@@ -280,17 +279,17 @@
             'about.title': '회사 소개 · 리더십',
             'about.lead': '기댈언덕은 임상심리 전문성이 있는 B2B 소프트웨어 기업입니다. 심리평가·임상 워크플로를 자동화하는 SaaS를 만들어 병원과 센터에 공급합니다.',
             'about.introTitle': '회사 소개',
-            'about.introList': '<li>임상심리 전문성이 있는 <strong>B2B SaaS 소프트웨어 기업</strong>입니다. 업종: 정보통신업 / 응용 소프트웨어 개발 및 공급업(722000).</li><li>만드는 것: 임상심리사 AI 워크플로 플랫폼(답안 인식·자동 채점·보고서 빌더), AI 치료·학습 전략·실행력 프로그램.</li><li>2026년 11월 강원특별자치도 강릉시에서 개업했습니다(사업자등록번호 167-01-04247). 외부 투자 없이 대표가 직접 설계·개발합니다.</li><li>소프트웨어를 가장 먼저 쓰는 임상 현장을 함께 운영하며, 그 현장의 병목을 제품 요구사항으로 삼습니다.</li>',
+            'about.introList': '<li>임상심리 전문성이 있는 <strong>B2B SaaS 소프트웨어 기업</strong>입니다. 업종: 정보통신업 / 응용 소프트웨어 개발 및 공급업(722000).</li><li>만드는 것: 임상심리사 AI 워크플로 플랫폼(답안 인식·자동 채점·보고서 빌더), AI 치료 보조·학습 전략·실행력 프로그램.</li><li>2026년 11월 강원특별자치도 강릉시에서 개업했습니다(사업자등록번호 167-01-04247). 외부 투자 없이 대표가 직접 설계·개발합니다.</li><li>소프트웨어를 가장 먼저 쓰는 임상 현장을 함께 운영하며, 그 현장의 병목을 제품 요구사항으로 삼습니다.</li>',
             'about.c1Title': '대표 · 자격',
             'about.c1List': '<li><strong>조준성</strong> · 대표 / 정신건강 임상심리사 1급 843호 (보건복지부)</li><li>MLST 학습전문가</li><li>강원대학교 일반대학원 임상·상담심리 석사</li><li>제품 설계, 채점 엔진, 문서 자동화 파이프라인을 직접 구현합니다.</li><li><a href="https://www.linkedin.com/in/js-cho-304182444" target="_blank" rel="noopener">LinkedIn 프로필</a></li>',
             'about.c2Title': '제품 개발 현황',
-            'about.c2List': '<li><strong>임상심리사 AI 워크플로 플랫폼</strong>: 종이 답안 인식, 규준 기반 자동 채점, 해석 초안, 보고서 빌더. 병원과 자체 센터의 실제 평가 업무에서 사용 중입니다.</li><li><strong>AI 치료·학습 전략·실행력 프로그램</strong>: 메타인지·인지행동 기반 코칭 소프트웨어. 자체 임상·학습 현장에서 파일럿으로 검증 중입니다.</li><li>공통 원칙: 규준과 절단점의 버전 관리, 원자료 보존, 개인정보 최소 수집과 비식별화 우선(Privacy by design).</li>',
+            'about.c2List': '<li><strong>임상심리사 AI 워크플로 플랫폼</strong>: 종이 답안 인식, 규준 기반 자동 채점, 해석 초안, 보고서 빌더. 병원과 자체 센터의 실제 평가 업무에서 사용 중입니다.</li><li><strong>AI 치료 보조·학습 전략·실행력 프로그램</strong>: 메타인지·인지행동 기반 코칭 소프트웨어. 자체 임상·학습 현장에서 파일럿으로 검증 중입니다.</li><li>공통 원칙: 규준과 절단점의 버전 관리, 원자료 보존, 개인정보 최소 수집과 비식별화 우선(Privacy by design).</li>',
             'about.c3Title': '실사용 기관 · 임상 경험',
             'about.c3List': '<li><strong>강원 지역 정신건강의학과 병원 1곳(비공개)</strong>: 실제 심리평가 업무에 제품을 사용 중입니다.</li><li><strong>자체 심리상담센터(강릉)</strong>: 모든 제품을 가장 먼저 쓰는 실사용 현장입니다.</li><li>종합병원·정신건강의학과·아동보호 전문기관·군 병원에서 심리평가와 자문을 해 왔습니다(기관명은 계약상 비공개).</li><li>임상심리사 워크플로 자동화라는 주제로 기관·학교 협업과 파일럿 도입을 함께할 파트너를 찾습니다.</li>',
             'about.devBadge': 'Product development',
             'about.devTitle': '만들고 있는 것',
             'about.devDesc': '지금 쓰이는 기능과 검증 중인 기능, 연구 중인 기능을 나눠 적습니다. 실제 사례로 검증되지 않은 기능은 제품에 넣지 않습니다.',
-            'about.r1Title': '운영 중',
+            'about.r1Title': '사용 중',
             'about.r1Desc': '채점·보고서 파이프라인. 답안 인식에서 서명된 보고서까지 한 기록에서 처리하고, 원자료와 계산 경로를 남깁니다.',
             'about.r1Tag1': '병원 1곳',
             'about.r1Tag2': '자체 센터',
@@ -352,11 +351,11 @@
             'rm.p1e': "Phase 1 · 2026 Q4 – 2027 Q1",
             'rm.p1t': "심리평가 자동화",
             'rm.p1d': "답안 인식·자동 채점·해석 초안·보고서 파이프라인. 병원 1곳과 자체 센터에서 사용 중이며, 기관 파일럿을 넓힙니다.",
-            'rm.p1s': "운영 중 · 파일럿 모집",
+            'rm.p1s': "사용 중 · 기관 파일럿 모집",
             'rm.p2e': "Phase 2 · 2027 Q2 – Q3",
-            'rm.p2t': "AI 치료·학습 전략 엔진",
+            'rm.p2t': "AI 치료 보조·학습 전략 엔진",
             'rm.p2d': "메타인지·인지행동 기반 실행력·학습 전략 프로그램을 자체 현장 파일럿에서 기관·학교 검증으로 넓힙니다.",
-            'rm.p2s': "검증 중 · 계획",
+            'rm.p2s': "검증 중",
             'rm.p3e': "Phase 3 · 2027 Q4",
             'rm.p3t': "기관용 통합 SaaS 플랫폼",
             'rm.p3d': "평가·치료·학습 기록을 하나로 잇고, 기관 계정·권한 관리와 구독을 갖춘 통합 플랫폼.",
@@ -394,7 +393,6 @@
 
             'footer.desc': 'Advancing mental health through evidence-based clinical practice and responsible AI.',
             'footer.logo': 'Gidael Counseling Center & AI Research Institute',
-            'footer.slogan': 'THIS IS ME! · Clinical excellence meets mental-health software',
             'footer.biz': 'Founder: Junsung Cho (Licensed Clinical Psychologist) · Business Reg. No.: 167-01-04247',
             'footer.address': '206, 14 Jukheon-gil 85beon-gil, Gangneung-si, Gangwon-do 25455, South Korea',
             'footer.phone': '+82-10-2931-0939',
@@ -421,7 +419,7 @@
             'home.p1Tag4': 'Clinician review',
             'home.p1More': 'Product details',
             'home.p2Eyebrow': 'Therapy · Learning · Execution',
-            'home.p2Title': 'AI therapy, learning strategy & execution program',
+            'home.p2Title': 'AI therapy-support, learning strategy & execution program',
             'home.p2Desc': 'Metacognition and cognitive-behavioural principles (ACT, CFT) turned into software. It removes unnecessary steps and cognitive load, sets one action for today, and carries the record into the next session and the next study plan.',
             'home.p2Tag1': 'Metacognition',
             'home.p2Tag2': 'Cognitive-behavioural',
@@ -452,7 +450,7 @@
             'home.pr3': 'Minimum personal data, de-identification first, access only for the people who need it.',
             'home.pr4': 'Nothing ships that has not been tested on real cases in a hospital or a centre first.',
 
-            'home.aiBadge': 'Gidael AI Research Institute',
+            'home.aiBadge': 'Gidael Counseling Center & AI Research Institute',
             'home.aiTitle': 'AI Research Institute',
             'home.aiDesc': 'We combine clinical psychology with AI to build mental-health software that is actually used. Research topics come from clinical bottlenecks, not from technology looking for a use.',
             'home.ai1Title': 'Clinical documentation AI',
@@ -488,7 +486,7 @@
             'sp.p1Status': 'In use · live assessment work at one psychiatric hospital in Gangwon (undisclosed) and our own centre',
             'sp.p1More': 'Product details',
             'sp.p2Eyebrow': 'Therapy · Learning · Execution',
-            'sp.p2Title': 'AI therapy, learning strategy & execution program',
+            'sp.p2Title': 'AI therapy-support, learning strategy & execution program',
             'sp.p2Desc': 'Metacognition and cognitive-behavioural principles (ACT, CFT) turned into everyday coaching software. A session ends with one action small enough to start, the client records what happened, and the record links the next session to the next study plan.',
             'sp.p2Tag1': 'One action a day',
             'sp.p2Tag2': 'Metacognitive check-in',
@@ -551,7 +549,7 @@
             "hp.c2s": "Planned pricing · by quote",
             "hp.c3t": "Three-phase roadmap",
             "hp.c3p1": "<b>Phase 1</b> Assessment automation · in use",
-            "hp.c3p2": "<b>Phase 2</b> AI therapy & learning strategy engine · in validation",
+            "hp.c3p2": "<b>Phase 2</b> AI therapy-support & learning strategy engine · in validation",
             "hp.c3p3": "<b>Phase 3</b> Integrated SaaS platform for institutions · planned",
             "hp.c3s": "A plan; it may change with validation results",
             "hp.btn1": "See adoption & planned pricing",
@@ -578,7 +576,7 @@
             'svc.aiModalO3': '<strong>Pilot</strong>: one or two batteries of your own cases first, then decide.',
             'svc.aiModalNote': 'In use today on live assessment work at one psychiatric hospital in Gangwon (undisclosed) and our own centre. For adoption or a demo: admin@gidael.co.kr',
 
-            'svc.thModalTitle': 'AI therapy, learning strategy & execution program',
+            'svc.thModalTitle': 'AI therapy-support, learning strategy & execution program',
             'svc.thModalSub': 'Metacognition and cognitive-behavioural coaching software with the steps taken out',
             'svc.thModalTag': 'Therapy · Learning · Execution · Gidael AI Research',
             'svc.thModalH0': 'Where it starts',
@@ -634,7 +632,7 @@
             'about.c1Title': 'Founder & credentials',
             'about.c1List': '<li><strong>Junsung Cho</strong> · Founder / Level-1 Mental Health Clinical Psychologist #843 (Ministry of Health and Welfare, Korea)</li><li>MLST Certified Learning Specialist</li><li>M.A. in Clinical & Counseling Psychology, Kangwon National University</li><li>Builds the product design, scoring engine and document-automation pipeline himself.</li><li><a href="https://www.linkedin.com/in/js-cho-304182444" target="_blank" rel="noopener">LinkedIn profile</a></li>',
             'about.c2Title': 'Product status',
-            'about.c2List': '<li><strong>AI workflow platform for clinical psychologists</strong>: paper answer-sheet capture, norm-based automated scoring, interpretation drafts, report builder — in live assessment work at one psychiatric hospital in Gangwon (undisclosed) and at our own centre.</li><li><strong>AI therapy · learning · execution program</strong>: metacognition and cognitive-behavioural coaching software, in pilot validation in our own clinical and learning settings.</li><li>Shared principles: versioned norms and cut-offs, raw responses retained, minimum personal data with de-identification first (privacy by design).</li>',
+            'about.c2List': '<li><strong>AI workflow platform for clinical psychologists</strong>: paper answer-sheet capture, norm-based automated scoring, interpretation drafts, report builder — in live assessment work at one psychiatric hospital in Gangwon (undisclosed) and at our own centre.</li><li><strong>AI therapy-support · learning · execution program</strong>: metacognition and cognitive-behavioural coaching software, in pilot validation in our own clinical and learning settings.</li><li>Shared principles: versioned norms and cut-offs, raw responses retained, minimum personal data with de-identification first (privacy by design).</li>',
             'about.c3Title': 'Where it is used',
             'about.c3List': '<li><strong>One psychiatric hospital in Gangwon (undisclosed)</strong>: the product is used in its live psychological-assessment work.</li><li><strong>Our own counselling centre in Gangneung</strong>: the first place every product has to work.</li><li>Assessment and consultation across general hospitals, psychiatric clinics, child-protection agencies and a military hospital (institutions undisclosed by contract).</li><li>We are looking for institutions and schools to pilot clinical-workflow automation with.</li>',
             'about.devBadge': 'Product development',
@@ -704,9 +702,9 @@
             'rm.p1d': "Response recognition, automated scoring, interpretation drafts and the report pipeline. In use at one hospital and our own centre; expanding institutional pilots.",
             'rm.p1s': "In use · seeking pilots",
             'rm.p2e': "Phase 2 · 2027 Q2 – Q3",
-            'rm.p2t': "AI therapy & learning-strategy engine",
+            'rm.p2t': "AI therapy-support & learning-strategy engine",
             'rm.p2d': "Extending the metacognition- and CBT-based execution and learning-strategy program from in-house pilots to validation with institutions and schools.",
-            'rm.p2s': "In validation · planned",
+            'rm.p2s': "In validation",
             'rm.p3e': "Phase 3 · 2027 Q4",
             'rm.p3t': "Integrated SaaS platform for institutions",
             'rm.p3d': "One platform linking assessment, therapy and learning records, with institutional accounts, permissions and subscriptions.",
