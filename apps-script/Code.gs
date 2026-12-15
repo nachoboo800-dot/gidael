@@ -12,7 +12,7 @@ function doPost(e) {
   var cut = function (v, n) { return String(v || '').slice(0, n).replace(/^[=+\-@]/, "'$&"); }; // 길이 제한 + 시트 수식 주입 막기
   var sheet = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
   if (sheet.getLastRow() === 0) sheet.appendRow(['받은 때', '이름', '연락처', '문의 종류', '연락 편한 시간', '내용', '첫 연락(영업일 하루 안)']);
-  sheet.appendRow([new Date(), cut(p.name, 40), cut(p.phone, 20), cut(p.kind, 20), cut(p.time, 60), cut(p.message, 500), '']);
+  sheet.appendRow([new Date(), cut(p.name, 40), "'" + String(p.phone || '').slice(0, 20), cut(p.kind, 20), cut(p.time, 60), cut(p.message, 500), '']); // 연락처 앞의 ' 는 010의 0이 숫자로 지워지지 않게 하는 표시
   if (NOTIFY_EMAIL) MailApp.sendEmail(NOTIFY_EMAIL, '[기댈언덕] 새 문의 1건', '홈페이지 문의가 1건 들어왔습니다. 문의 시트를 확인해 주세요.');
   return out('ok');
 }
