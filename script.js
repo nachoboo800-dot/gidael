@@ -268,7 +268,7 @@ document.addEventListener('DOMContentLoaded', () => {
 /* ----- 초기상담 문의 양식 -----
    받는 곳: 구글 Apps Script 웹 앱 주소(apps-script/Code.gs를 배포해 받은 주소)를 아래에 넣는다.
    비어 있으면 보내지 않고 전화·오픈톡을 안내한다. */
-const INQUIRY_ENDPOINT = '';
+const INQUIRY_ENDPOINT = 'https://script.google.com/macros/s/AKfycby6Ol5HnDb9rUcU4Ql48Nj5sB0MiHlrq7pMC4rTg_tLqnsWPdil7WrM0iUijwinbGK8/exec';
 (function () {
     const form = document.getElementById('inquiry-form');
     if (!form) return;
